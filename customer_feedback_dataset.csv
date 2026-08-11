@@ -1,0 +1,501 @@
+Feedback_ID,Order_ID,Order_Date,Customer_ID,State,City,Store_Type,Category,Subcategory,Product_Name,Quantity,Unit_Price,Sales,Cost,Profit,Delivery_Method,Delivery_Days,Rating,Review,Sentiment,Feedback_Topic
+FB001,ORD001,11/12/2025,CUST134,Maharashtra,Nagpur,Physical,Home,Kitchen,Coffee Mug Set,2,799,1598,900,698,Store Pickup,0,1,Very disappointed with the extremely slow delivery.,Negative,Late Delivery
+FB002,ORD002,12/26/2025,CUST134,Maharashtra,Nagpur,Online,Footwear,Sandals,Casual Sandals,3,1199,3597,2550,1047,Standard,7,1,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB003,ORD003,4/18/2025,CUST076,Gujarat,Surat,Physical,Beauty,Skincare,Face Serum,1,1299,1299,750,549,Store Pickup,0,5,Excellent value for money.,Positive,Price
+FB004,ORD004,10/19/2025,CUST108,Telangana,Warangal,Online,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Express,2,1,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB005,ORD005,6/3/2025,CUST003,Odisha,Cuttack,Online,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Standard,4,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB006,ORD006,9/1/2025,CUST082,Telangana,Warangal,Online,Home,Kitchen,Storage Container Set,1,999,999,600,399,Express,1,4,"Happy with the product, though delivery could have been faster.",Positive,Late Delivery
+FB007,ORD007,12/5/2025,CUST110,Maharashtra,Nagpur,Physical,Footwear,Sandals,Casual Sandals,1,1199,1199,850,349,Store Pickup,0,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB008,ORD008,12/9/2025,CUST120,Rajasthan,Udaipur,Physical,Beauty,Haircare,Shampoo,1,599,599,350,249,Store Pickup,0,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB009,ORD009,7/11/2025,CUST064,Telangana,Warangal,Physical,Footwear,Formal Shoes,Loafers,1,2599,2599,1800,799,Store Pickup,0,3,"There was a minor issue with the order, but it was eventually resolved.",Neutral,Wrong Item
+FB010,ORD010,7/28/2025,CUST147,Haryana,Faridabad,Online,Beauty,Skincare,Face Moisturizer,2,799,1598,1000,598,Standard,6,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB011,ORD011,2/27/2025,CUST038,Maharashtra,Mumbai,Physical,Home,Decor,Ceramic Vase,1,899,899,550,349,Store Pickup,0,2,The product is not worth the price.,Negative,Price
+FB012,ORD012,11/13/2025,CUST125,Rajasthan,Jaipur,Online,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Standard,5,4,The product is definitely worth the price.,Positive,Price
+FB013,ORD013,10/28/2025,CUST005,Punjab,Amritsar,Online,Footwear,Formal Shoes,Oxford Shoes,1,2999,2999,2100,899,Express,1,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB014,ORD014,11/10/2025,CUST039,Telangana,Warangal,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Express,2,3,The product quality is average.,Neutral,Product Quality
+FB015,ORD015,1/12/2025,CUST040,Telangana,Hyderabad,Physical,Footwear,Slippers,House Slippers,1,699,699,400,299,Store Pickup,0,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB016,ORD016,5/25/2025,CUST149,Delhi,Delhi,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Standard,7,1,Very disappointed with this product.,Negative,Product Experience
+FB017,ORD017,5/21/2025,CUST102,Uttar Pradesh,Lucknow,Physical,Accessories,Jewellery,Gold-Plated Necklace,2,1599,3198,1900,1298,Store Pickup,0,3,"The product is okay, nothing special.",Neutral,Product Experience
+FB018,ORD018,1/9/2025,CUST023,Maharashtra,Pune,Online,Beauty,Haircare,Shampoo,2,599,1198,700,498,Express,2,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB019,ORD019,11/24/2025,CUST030,Telangana,Hyderabad,Physical,Beauty,Haircare,Hair Serum,2,899,1798,1000,798,Store Pickup,0,2,The product is not worth the price.,Negative,Price
+FB020,ORD020,3/1/2025,CUST049,Maharashtra,Mumbai,Physical,Clothing,Trousers,Wide Leg Trousers,1,1599,1599,1000,599,Store Pickup,0,5,Excellent value for money.,Positive,Price
+FB021,ORD021,3/16/2025,CUST059,Maharashtra,Nagpur,Physical,Beauty,Skincare,Face Moisturizer,2,799,1598,1000,598,Store Pickup,0,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB022,ORD022,12/25/2025,CUST018,West Bengal,Kolkata,Physical,Accessories,Jewellery,Gold-Plated Necklace,2,1599,3198,1900,1298,Store Pickup,0,4,I absolutely love this product.,Positive,Product Experience
+FB023,ORD023,4/25/2025,CUST028,Tamil Nadu,Chennai,Online,Accessories,Jewellery,Silver Earrings,1,999,999,550,449,Standard,6,4,I absolutely love this product.,Positive,Product Experience
+FB024,ORD024,12/22/2025,CUST053,Gujarat,Ahmedabad,Online,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Express,2,5,I absolutely love this product.,Positive,Product Experience
+FB025,ORD025,12/5/2025,CUST064,Karnataka,Bengaluru,Online,Footwear,Formal Shoes,Loafers,1,2599,2599,1800,799,Standard,5,3,The product quality is average.,Neutral,Product Quality
+FB026,ORD026,12/4/2025,CUST123,Telangana,Warangal,Online,Clothing,Shirts,Casual Shirt,2,999,1998,1200,798,Standard,5,4,Very happy with my overall experience.,Positive,Product Experience
+FB027,ORD027,5/12/2025,CUST023,Delhi,Delhi,Online,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Express,2,1,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB028,ORD028,11/16/2025,CUST084,Gujarat,Ahmedabad,Online,Footwear,Sandals,Flat Sandals,2,999,1998,1300,698,Standard,6,2,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB029,ORD029,11/22/2025,CUST037,West Bengal,Siliguri,Physical,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Store Pickup,0,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB030,ORD030,7/15/2025,CUST078,Haryana,Faridabad,Physical,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Store Pickup,0,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB031,ORD031,6/12/2025,CUST117,Gujarat,Surat,Online,Accessories,Watches,Digital Watch,2,3499,6998,4800,2198,Standard,3,5,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB032,ORD032,7/13/2025,CUST093,West Bengal,Kolkata,Physical,Home,Bedding,Cotton Bedsheet,2,1299,2598,1800,798,Store Pickup,0,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB033,ORD033,9/4/2025,CUST044,Andhra Pradesh,Vishakapatnam,Physical,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Store Pickup,0,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB034,ORD034,6/26/2025,CUST029,Uttar Pradesh,Noida,Physical,Clothing,Dresses,Floral Midi Dress,1,1499,1499,950,549,Store Pickup,0,1,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB035,ORD035,9/18/2025,CUST083,Andhra Pradesh,Vijaywada,Physical,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Store Pickup,0,2,I would not recommend this product.,Negative,Product Experience
+FB036,ORD036,6/19/2025,CUST015,Madhya Pradesh,Bhopal,Online,Accessories,Sunglasses,Aviator Sunglasses,3,1499,4497,2700,1797,Standard,4,2,The package arrived damaged.,Negative,Packaging
+FB037,ORD037,3/12/2025,CUST010,West Bengal,Siliguri,Online,Accessories,Handbags,Mini Tote Bag,2,1999,3998,2700,1298,Express,1,3,An average experience overall.,Neutral,Product Experience
+FB038,ORD038,8/22/2025,CUST015,Andhra Pradesh,Vishakapatnam,Physical,Beauty,Skincare,Face Serum,1,1299,1299,750,549,Store Pickup,0,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB039,ORD039,7/7/2025,CUST080,Maharashtra,Mumbai,Physical,Home,Kitchen,Coffee Mug Set,4,799,3196,1800,1396,Store Pickup,0,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB040,ORD040,5/19/2025,CUST086,Kerala,kochi,Online,Beauty,Skincare,Face Moisturizer,2,799,1598,1000,598,Express,3,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB041,ORD041,2/21/2025,CUST063,Haryana,Gurugram,Physical,Footwear,Formal Shoes,Oxford Shoes,3,2999,8997,6300,2697,Store Pickup,0,2,The size was completely wrong and did not fit.,Negative,Size & Fit
+FB042,ORD042,6/22/2025,CUST090,Maharashtra,Pune,Physical,Beauty,Makeup,Foundation,1,1199,1199,700,499,Store Pickup,0,4,The product arrived safely and was packaged very well.,Positive,Packaging
+FB043,ORD043,11/20/2025,CUST002,Rajasthan,Jaipur,Online,Beauty,Skincare,Face Serum,1,1299,1299,750,549,Express,1,3,The product quality is average.,Neutral,Product Quality
+FB044,ORD044,1/11/2025,CUST048,Maharashtra,Nagpur,Online,Home,Bedding,Comforter,2,2499,4998,3400,1598,Express,3,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB045,ORD045,5/7/2025,CUST073,Telangana,Warangal,Physical,Home,Kitchen,Coffee Mug Set,1,799,799,450,349,Store Pickup,0,4,Very happy with my overall experience.,Positive,Product Experience
+FB046,ORD046,3/27/2025,CUST039,Tamil Nadu,Chennai,Online,Footwear,Sandals,Casual Sandals,1,1199,1199,850,349,Standard,3,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB047,ORD047,2/11/2025,CUST047,Telangana,Warangal,Online,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Express,3,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB048,ORD048,3/15/2025,CUST056,Telangana,Warangal,Online,Home,Kitchen,Coffee Mug Set,1,799,799,450,349,Standard,6,4,Very happy with my overall experience.,Positive,Product Experience
+FB049,ORD049,10/10/2025,CUST136,Andhra Pradesh,Vishakapatnam,Online,Beauty,Skincare,Face Serum,1,1299,1299,750,549,Standard,4,3,The product quality is average.,Neutral,Product Quality
+FB050,ORD050,3/26/2025,CUST109,Tamil Nadu,Chennai,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Standard,7,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB051,ORD051,1/21/2025,CUST087,Uttar Pradesh,Noida,Online,Footwear,Slippers,House Slippers,1,699,699,400,299,Standard,4,5,The size is perfect and fits really well.,Positive,Size & Fit
+FB052,ORD052,12/27/2025,CUST042,Telangana,Hyderabad,Online,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Express,3,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB053,ORD053,2/18/2025,CUST030,Telangana,Hyderabad,Online,Beauty,Haircare,Shampoo,1,599,599,350,249,Express,3,3,The packaging was basic but adequate.,Neutral,Packaging
+FB054,ORD054,1/29/2025,CUST044,Tamil Nadu,Coimbatore,Physical,Clothing,Dresses,Floral Midi Dress,1,1499,1499,950,549,Store Pickup,0,2,The size was completely wrong and did not fit.,Negative,Size & Fit
+FB055,ORD055,4/14/2025,CUST118,Delhi,Delhi,Physical,Footwear,Sneakers,Everyday Sneakers,2,2499,4998,3600,1398,Store Pickup,0,5,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB056,ORD056,9/17/2025,CUST030,Maharashtra,Pune,Physical,Clothing,Jeans,Wide Leg Jeans,3,2099,6297,4200,2097,Store Pickup,0,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB057,ORD057,1/8/2025,CUST118,Punjab,Ludhiana,Online,Footwear,Formal Shoes,Loafers,2,2599,5198,3600,1598,Standard,4,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB058,ORD058,9/24/2025,CUST115,Kerala,Thiruvananthapuram,Online,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Standard,3,2,The delivery was seriously delayed.,Negative,Late Delivery
+FB059,ORD059,7/6/2025,CUST145,Maharashtra,Mumbai,Online,Beauty,Haircare,Shampoo,1,599,599,350,249,Express,2,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB060,ORD060,2/14/2025,CUST080,West Bengal,Siliguri,Online,Footwear,Sandals,Casual Sandals,2,1199,2398,1700,698,Express,2,3,"The fit is okay, though not exactly what I expected.",Neutral,Size & Fit
+FB061,ORD061,6/20/2025,CUST039,West Bengal,Siliguri,Online,Home,Kitchen,Coffee Mug Set,1,799,799,450,349,Standard,5,2,I would not recommend this product.,Negative,Product Experience
+FB062,ORD062,12/11/2025,CUST117,West Bengal,Kolkata,Online,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Standard,5,4,The product arrived safely and was packaged very well.,Positive,Packaging
+FB063,ORD063,1/6/2025,CUST031,Gujarat,Ahmedabad,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Express,2,2,The product delivered was not what I ordered.,Negative,Wrong Item
+FB064,ORD064,3/28/2025,CUST134,Karnataka,Bengaluru,Online,Clothing,Jeans,Straight Fit Jeans,1,1899,1899,1250,649,Standard,3,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB065,ORD065,2/6/2025,CUST091,Andhra Pradesh,Vijaywada,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Standard,7,1,Very disappointed with the lack of support.,Negative,Customer Service
+FB066,ORD066,4/16/2025,CUST035,Telangana,Hyderabad,Physical,Footwear,Slippers,House Slippers,1,699,699,400,299,Store Pickup,0,5,The size is perfect and fits really well.,Positive,Size & Fit
+FB067,ORD067,1/9/2025,CUST093,Karnataka,Bengaluru,Online,Clothing,Shirts,Formal Shirt,2,1499,2998,1900,1098,Express,2,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB068,ORD068,10/15/2025,CUST043,Karnataka,Bengaluru,Physical,Home,Storage,Storage Basket,2,699,1398,800,598,Store Pickup,0,2,The product is not worth the price.,Negative,Price
+FB069,ORD069,11/27/2025,CUST091,Andhra Pradesh,Vishakapatnam,Online,Beauty,Makeup,Foundation,1,1199,1199,700,499,Express,3,2,Far too expensive for the quality.,Negative,Price
+FB070,ORD070,4/12/2025,CUST016,Rajasthan,Udaipur,Online,Clothing,Dresses,Maxi Dress,1,1899,1899,1200,699,Express,3,3,The support team was okay but could have responded faster.,Neutral,Customer Service
+FB071,ORD071,11/16/2025,CUST082,Punjab,Ludhiana,Online,Clothing,Jeans,Straight Fit Jeans,2,1899,3798,2500,1298,Express,3,1,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB072,ORD072,10/16/2025,CUST059,Rajasthan,Jaipur,Online,Beauty,Makeup,Matte Lipstick,2,699,1398,800,598,Standard,3,4,"There was a small mix-up initially, but it was resolved quickly.",Positive,Wrong Item
+FB073,ORD073,8/23/2025,CUST120,Maharashtra,Nagpur,Physical,Clothing,Tops,Crop Top,1,699,699,400,299,Store Pickup,0,2,Very disappointed with the extremely slow delivery.,Negative,Late Delivery
+FB074,ORD074,2/18/2025,CUST074,Kerala,Thiruvananthapuram,Online,Home,Storage,Storage Basket,1,699,699,400,299,Standard,3,2,The package arrived damaged.,Negative,Packaging
+FB075,ORD075,3/24/2025,CUST045,Karnataka,Bengaluru,Physical,Footwear,Slippers,House Slippers,1,699,699,400,299,Store Pickup,0,2,Very disappointed with this product.,Negative,Product Experience
+FB076,ORD076,12/25/2025,CUST128,Rajasthan,Jaipur,Online,Accessories,Watches,Digital Watch,1,3499,3499,2400,1099,Express,3,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB077,ORD077,12/27/2025,CUST066,Telangana,Hyderabad,Online,Footwear,Sneakers,Everyday Sneakers,2,2499,4998,3600,1398,Standard,4,5,Very happy with my overall experience.,Positive,Product Experience
+FB078,ORD078,3/11/2025,CUST094,Karnataka,Mysore,Physical,Beauty,Makeup,Foundation,1,1199,1199,700,499,Store Pickup,0,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB079,ORD079,1/9/2025,CUST080,Madhya Pradesh,Indore,Online,Home,Kitchen,Coffee Mug Set,3,799,2397,1350,1047,Express,3,1,The order arrived much later than expected.,Negative,Late Delivery
+FB080,ORD080,10/11/2025,CUST143,Kerala,kochi,Online,Beauty,Skincare,Face Serum,1,1299,1299,750,549,Standard,4,3,The product quality is average.,Neutral,Product Quality
+FB081,ORD081,7/30/2025,CUST108,Telangana,Hyderabad,Physical,Accessories,Jewellery,Silver Earrings,2,999,1998,1100,898,Store Pickup,0,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB082,ORD082,11/17/2025,CUST065,Tamil Nadu,Coimbatore,Online,Home,Decor,Wall Art,1,1499,1499,900,599,Standard,6,2,The package arrived damaged.,Negative,Packaging
+FB083,ORD083,6/2/2025,CUST116,Tamil Nadu,Coimbatore,Physical,Home,Bedding,Cotton Bedsheet,2,1299,2598,1800,798,Store Pickup,0,2,Very disappointed with the extremely slow delivery.,Negative,Late Delivery
+FB084,ORD084,1/6/2025,CUST104,Andhra Pradesh,Vijaywada,Online,Beauty,Makeup,Foundation,1,1199,1199,700,499,Standard,4,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB085,ORD085,6/7/2025,CUST083,Uttar Pradesh,Lucknow,Online,Beauty,Fragrance,Body Mist,4,899,3596,2000,1596,Express,1,5,Customer service quickly replaced the incorrect item.,Positive,Wrong Item
+FB086,ORD086,10/24/2025,CUST148,Rajasthan,Jaipur,Online,Footwear,Formal Shoes,Loafers,1,2599,2599,1800,799,Express,1,4,Very happy with my overall experience.,Positive,Product Experience
+FB087,ORD087,5/30/2025,CUST100,Telangana,Warangal,Online,Home,Bedding,Cotton Bedsheet,2,1299,2598,1800,798,Express,1,4,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB088,ORD088,4/24/2025,CUST115,Maharashtra,Mumbai,Online,Home,Bedding,Cotton Bedsheet,1,1299,1299,900,399,Express,2,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB089,ORD089,3/23/2025,CUST032,Karnataka,Mysore,Online,Home,Storage,Drawer Organizer,1,599,599,350,249,Express,1,2,The delivery was seriously delayed.,Negative,Late Delivery
+FB090,ORD090,8/28/2025,CUST076,Tamil Nadu,Chennai,Online,Accessories,Watches,Digital Watch,4,3499,13996,9600,4396,Standard,7,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB091,ORD091,2/5/2025,CUST144,Telangana,Warangal,Physical,Beauty,Makeup,Matte Lipstick,3,699,2097,1200,897,Store Pickup,0,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB092,ORD092,2/19/2025,CUST033,Haryana,Gurugram,Online,Footwear,Formal Shoes,Oxford Shoes,1,2999,2999,2100,899,Standard,3,1,Very disappointed with this product.,Negative,Product Experience
+FB093,ORD093,10/6/2025,CUST089,Tamil Nadu,Coimbatore,Online,Beauty,Fragrance,Body Mist,1,899,899,500,399,Standard,5,2,The package arrived damaged.,Negative,Packaging
+FB094,ORD094,8/13/2025,CUST124,Andhra Pradesh,Vishakapatnam,Online,Clothing,Dresses,Floral Midi Dress,1,1499,1499,950,549,Express,2,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB095,ORD095,9/10/2025,CUST066,Maharashtra,Mumbai,Online,Clothing,Tops,Crop Top,2,699,1398,800,598,Standard,3,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB096,ORD096,5/16/2025,CUST144,Karnataka,Bengaluru,Online,Clothing,Trousers,Formal Trousers,3,1799,5397,3450,1947,Standard,5,2,The size was completely wrong and did not fit.,Negative,Size & Fit
+FB097,ORD097,2/5/2025,CUST033,Haryana,Faridabad,Online,Beauty,Makeup,Matte Lipstick,1,699,699,400,299,Express,2,4,Really impressed with the quality of this product.,Positive,Product Quality
+FB098,ORD098,3/19/2025,CUST018,Maharashtra,Mumbai,Online,Beauty,Haircare,Shampoo,2,599,1198,700,498,Express,2,4,I absolutely love this product.,Positive,Product Experience
+FB099,ORD099,11/25/2025,CUST026,Andhra Pradesh,Vishakapatnam,Online,Beauty,Skincare,Face Serum,1,1299,1299,750,549,Standard,6,1,The product is not worth the price.,Negative,Price
+FB100,ORD100,2/12/2025,CUST142,Uttar Pradesh,Noida,Physical,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Store Pickup,0,3,The packaging was basic but adequate.,Neutral,Packaging
+FB101,ORD101,1/1/2025,CUST089,Haryana,Gurugram,Online,Home,Decor,Wall Art,1,1499,1499,900,599,Standard,4,2,I would not recommend this product.,Negative,Product Experience
+FB102,ORD102,6/12/2025,CUST111,Tamil Nadu,Coimbatore,Online,Clothing,Shirts,Casual Shirt,2,999,1998,1200,798,Express,2,2,The size was completely wrong and did not fit.,Negative,Size & Fit
+FB103,ORD103,5/29/2025,CUST105,Karnataka,Mysore,Physical,Clothing,Tops,Cotton Top,4,799,3196,1800,1396,Store Pickup,0,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB104,ORD104,4/13/2025,CUST075,Karnataka,Mysore,Online,Beauty,Haircare,Hair Serum,1,899,899,500,399,Express,1,4,"There was a small mix-up initially, but it was resolved quickly.",Positive,Wrong Item
+FB105,ORD105,4/28/2025,CUST003,Telangana,Warangal,Online,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Express,2,1,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB106,ORD106,7/13/2025,CUST101,Telangana,Hyderabad,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Express,1,5,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB107,ORD107,1/26/2025,CUST109,Haryana,Faridabad,Physical,Home,Kitchen,Coffee Mug Set,2,799,1598,900,698,Store Pickup,0,1,Very unhappy with the overall quality.,Negative,Product Quality
+FB108,ORD108,1/7/2025,CUST138,Telangana,Warangal,Physical,Beauty,Makeup,Matte Lipstick,3,699,2097,1200,897,Store Pickup,0,5,The product is definitely worth the price.,Positive,Price
+FB109,ORD109,1/15/2025,CUST139,Haryana,Gurugram,Online,Clothing,Dresses,Maxi Dress,2,1899,3798,2400,1398,Express,1,1,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB110,ORD110,8/24/2025,CUST119,Andhra Pradesh,Vishakapatnam,Online,Home,Kitchen,Coffee Mug Set,1,799,799,450,349,Express,1,5,Very happy with my overall experience.,Positive,Product Experience
+FB111,ORD111,7/4/2025,CUST044,Telangana,Hyderabad,Physical,Beauty,Haircare,Hair Serum,1,899,899,500,399,Store Pickup,0,2,The product is not worth the price.,Negative,Price
+FB112,ORD112,4/26/2025,CUST094,Maharashtra,Nagpur,Online,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Express,1,1,I would not recommend this product.,Negative,Product Experience
+FB113,ORD113,9/16/2025,CUST032,Maharashtra,Pune,Online,Home,Bedding,Comforter,1,2499,2499,1700,799,Express,1,3,"Delivery took slightly longer than expected, but it was manageable.",Neutral,Late Delivery
+FB114,ORD114,6/14/2025,CUST016,Telangana,Warangal,Physical,Clothing,Tops,Crop Top,1,699,699,400,299,Store Pickup,0,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB115,ORD115,11/6/2025,CUST023,Tamil Nadu,Chennai,Physical,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Store Pickup,0,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB116,ORD116,8/21/2025,CUST121,Madhya Pradesh,Indore,Online,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Standard,3,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB117,ORD117,8/10/2025,CUST114,Uttar Pradesh,Noida,Online,Footwear,Sandals,Casual Sandals,4,1199,4796,3400,1396,Express,1,4,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB118,ORD118,3/24/2025,CUST037,Delhi,Delhi,Physical,Beauty,Haircare,Hair Serum,1,899,899,500,399,Store Pickup,0,1,Very disappointed with this product.,Negative,Product Experience
+FB119,ORD119,8/31/2025,CUST129,Tamil Nadu,Coimbatore,Physical,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Store Pickup,0,4,The support team resolved my issue quickly.,Positive,Customer Service
+FB120,ORD120,9/24/2025,CUST077,Telangana,Warangal,Online,Clothing,Dresses,Maxi Dress,4,1899,7596,4800,2796,Standard,4,5,I absolutely love this product.,Positive,Product Experience
+FB121,ORD121,1/18/2025,CUST135,Karnataka,Mysore,Physical,Home,Bedding,Cotton Bedsheet,1,1299,1299,900,399,Store Pickup,0,3,"Delivery took slightly longer than expected, but it was manageable.",Neutral,Late Delivery
+FB122,ORD122,3/10/2025,CUST095,Delhi,Delhi,Online,Accessories,Handbags,Shoulder Bag,1,2499,2499,1650,849,Express,1,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB123,ORD123,6/9/2025,CUST076,Telangana,Hyderabad,Online,Accessories,Sunglasses,Aviator Sunglasses,3,1499,4497,2700,1797,Standard,7,1,The delivery was seriously delayed.,Negative,Late Delivery
+FB124,ORD124,10/29/2025,CUST026,Karnataka,Mysore,Physical,Beauty,Fragrance,Floral Perfume,2,1999,3998,2400,1598,Store Pickup,0,2,Very disappointed with this product.,Negative,Product Experience
+FB125,ORD125,5/19/2025,CUST146,Andhra Pradesh,Vijaywada,Online,Home,Kitchen,Coffee Mug Set,1,799,799,450,349,Express,3,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB126,ORD126,6/22/2025,CUST137,Andhra Pradesh,Vijaywada,Online,Home,Kitchen,Storage Container Set,1,999,999,600,399,Standard,7,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB127,ORD127,8/26/2025,CUST129,Telangana,Hyderabad,Online,Beauty,Haircare,Hair Serum,1,899,899,500,399,Standard,3,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB128,ORD128,6/12/2025,CUST131,Tamil Nadu,Coimbatore,Online,Accessories,Sunglasses,Aviator Sunglasses,4,1499,5996,3600,2396,Standard,3,2,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB129,ORD129,7/10/2025,CUST063,Tamil Nadu,Chennai,Physical,Home,Storage,Storage Basket,1,699,699,400,299,Store Pickup,0,2,Very disappointed with this product.,Negative,Product Experience
+FB130,ORD130,7/20/2025,CUST013,Punjab,Ludhiana,Physical,Clothing,Tops,Crop Top,1,699,699,400,299,Store Pickup,0,2,The package arrived damaged.,Negative,Packaging
+FB131,ORD131,9/5/2025,CUST068,Madhya Pradesh,Indore,Online,Footwear,Formal Shoes,Oxford Shoes,3,2999,8997,6300,2697,Standard,3,2,The package arrived damaged.,Negative,Packaging
+FB132,ORD132,1/27/2025,CUST103,Andhra Pradesh,Vijaywada,Online,Footwear,Formal Shoes,Oxford Shoes,1,2999,2999,2100,899,Express,2,2,Very uncomfortable and poorly fitted.,Negative,Size & Fit
+FB133,ORD133,8/6/2025,CUST071,Telangana,Warangal,Online,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Express,1,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB134,ORD134,3/31/2025,CUST082,Telangana,Hyderabad,Online,Clothing,Trousers,Formal Trousers,1,1799,1799,1150,649,Standard,4,4,Really impressed with the quality of this product.,Positive,Product Quality
+FB135,ORD135,10/24/2025,CUST127,Kerala,Thiruvananthapuram,Online,Home,Storage,Storage Basket,1,699,699,400,299,Standard,3,2,The delivery was seriously delayed.,Negative,Late Delivery
+FB136,ORD136,2/20/2025,CUST049,Maharashtra,Mumbai,Online,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Standard,6,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB137,ORD137,12/13/2025,CUST051,Haryana,Faridabad,Online,Footwear,Sandals,Casual Sandals,1,1199,1199,850,349,Express,1,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB138,ORD138,4/14/2025,CUST115,Tamil Nadu,Chennai,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Express,2,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB139,ORD139,8/22/2025,CUST140,Tamil Nadu,Chennai,Online,Beauty,Skincare,Face Moisturizer,4,799,3196,2000,1196,Express,1,4,"There was a small mix-up initially, but it was resolved quickly.",Positive,Wrong Item
+FB140,ORD140,5/13/2025,CUST116,Telangana,Warangal,Physical,Accessories,Sunglasses,Aviator Sunglasses,2,1499,2998,1800,1198,Store Pickup,0,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB141,ORD141,5/5/2025,CUST039,Telangana,Hyderabad,Online,Beauty,Haircare,Shampoo,1,599,599,350,249,Express,1,5,The product is definitely worth the price.,Positive,Price
+FB142,ORD142,4/28/2025,CUST013,Haryana,Faridabad,Online,Footwear,Slippers,House Slippers,3,699,2097,1200,897,Express,2,5,The size is perfect and fits really well.,Positive,Size & Fit
+FB143,ORD143,1/13/2025,CUST123,Karnataka,Mysore,Online,Home,Storage,Storage Basket,2,699,1398,800,598,Standard,7,2,Very disappointed with the extremely slow delivery.,Negative,Late Delivery
+FB144,ORD144,12/20/2025,CUST084,Tamil Nadu,Chennai,Physical,Clothing,Tops,Crop Top,1,699,699,400,299,Store Pickup,0,3,The product quality is average.,Neutral,Product Quality
+FB145,ORD145,1/30/2025,CUST138,Karnataka,Bengaluru,Online,Accessories,Watches,Digital Watch,1,3499,3499,2400,1099,Express,2,2,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB146,ORD146,7/16/2025,CUST070,Karnataka,Mysore,Online,Clothing,Dresses,Floral Midi Dress,2,1499,2998,1900,1098,Express,2,1,The product delivered was not what I ordered.,Negative,Wrong Item
+FB147,ORD147,9/25/2025,CUST134,Madhya Pradesh,Indore,Physical,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Store Pickup,0,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB148,ORD148,2/23/2025,CUST147,Karnataka,Bengaluru,Online,Footwear,Formal Shoes,Oxford Shoes,1,2999,2999,2100,899,Standard,5,3,The price is reasonable for what you get.,Neutral,Price
+FB149,ORD149,4/6/2025,CUST012,Rajasthan,Jaipur,Online,Home,Bedding,Cotton Bedsheet,2,1299,2598,1800,798,Express,3,4,Really impressed with the quality of this product.,Positive,Product Quality
+FB150,ORD150,7/20/2025,CUST029,Telangana,Hyderabad,Online,Clothing,Trousers,Formal Trousers,1,1799,1799,1150,649,Express,1,5,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB151,ORD151,10/31/2025,CUST122,Karnataka,Bengaluru,Physical,Home,Bedding,Cotton Bedsheet,2,1299,2598,1800,798,Store Pickup,0,2,Very disappointed with the lack of support.,Negative,Customer Service
+FB152,ORD152,2/16/2025,CUST140,Tamil Nadu,Chennai,Online,Home,Decor,Ceramic Vase,1,899,899,550,349,Standard,6,5,Customer service quickly replaced the incorrect item.,Positive,Wrong Item
+FB153,ORD153,8/31/2025,CUST070,Telangana,Hyderabad,Online,Home,Storage,Storage Basket,1,699,699,400,299,Express,3,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB154,ORD154,3/26/2025,CUST047,Maharashtra,Mumbai,Online,Footwear,Sandals,Casual Sandals,2,1199,2398,1700,698,Standard,5,5,Excellent value for money.,Positive,Price
+FB155,ORD155,1/29/2025,CUST003,Karnataka,Bengaluru,Online,Clothing,Dresses,Floral Midi Dress,3,1499,4497,2850,1647,Standard,5,1,The size was completely wrong and did not fit.,Negative,Size & Fit
+FB156,ORD156,8/28/2025,CUST142,Gujarat,Ahmedabad,Online,Accessories,Sunglasses,Aviator Sunglasses,1,1499,1499,900,599,Express,1,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB157,ORD157,2/26/2025,CUST061,Telangana,Hyderabad,Online,Footwear,Sneakers,Everyday Sneakers,2,2499,4998,3600,1398,Standard,7,1,Very unhappy with the overall quality.,Negative,Product Quality
+FB158,ORD158,3/28/2025,CUST059,West Bengal,Siliguri,Online,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Express,3,2,The order arrived much later than expected.,Negative,Late Delivery
+FB159,ORD159,12/29/2025,CUST110,Maharashtra,Nagpur,Online,Beauty,Haircare,Shampoo,3,599,1797,1050,747,Express,2,4,Very happy with my overall experience.,Positive,Product Experience
+FB160,ORD160,5/15/2025,CUST102,Karnataka,Bengaluru,Online,Clothing,Trousers,Wide Leg Trousers,1,1599,1599,1000,599,Standard,3,1,Very unhappy with the overall quality.,Negative,Product Quality
+FB161,ORD161,7/25/2025,CUST032,Kerala,Thiruvananthapuram,Online,Clothing,Tops,Cotton Top,2,799,1598,900,698,Express,1,2,The product is not worth the price.,Negative,Price
+FB162,ORD162,2/21/2025,CUST054,Kerala,kochi,Online,Home,Decor,Wall Art,1,1499,1499,900,599,Standard,4,4,Customer service quickly replaced the incorrect item.,Positive,Wrong Item
+FB163,ORD163,12/27/2025,CUST034,Maharashtra,Pune,Online,Home,Kitchen,Storage Container Set,1,999,999,600,399,Express,1,3,"The order was a little late, but overall it was okay.",Neutral,Late Delivery
+FB164,ORD164,10/4/2025,CUST141,Andhra Pradesh,Vishakapatnam,Online,Footwear,Slippers,House Slippers,1,699,699,400,299,Standard,3,4,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB165,ORD165,4/12/2025,CUST067,Andhra Pradesh,Vijaywada,Online,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Express,3,3,An average experience overall.,Neutral,Product Experience
+FB166,ORD166,10/27/2025,CUST037,Maharashtra,Mumbai,Online,Clothing,Trousers,Formal Trousers,1,1799,1799,1150,649,Standard,5,5,The size is perfect and fits really well.,Positive,Size & Fit
+FB167,ORD167,6/17/2025,CUST117,Telangana,Hyderabad,Online,Home,Bedding,Comforter,1,2499,2499,1700,799,Express,3,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB168,ORD168,1/3/2025,CUST062,Maharashtra,Mumbai,Online,Footwear,Slippers,Flip Flops,1,499,499,280,219,Standard,7,3,The packaging was basic but adequate.,Neutral,Packaging
+FB169,ORD169,5/22/2025,CUST089,Telangana,Warangal,Online,Footwear,Sandals,Casual Sandals,1,1199,1199,850,349,Express,2,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB170,ORD170,11/10/2025,CUST045,Andhra Pradesh,Vijaywada,Physical,Home,Bedding,Cotton Bedsheet,3,1299,3897,2700,1197,Store Pickup,0,3,"The package was okay, nothing particularly impressive.",Neutral,Packaging
+FB171,ORD171,7/22/2025,CUST066,Telangana,Hyderabad,Online,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Express,1,2,The package arrived damaged.,Negative,Packaging
+FB172,ORD172,8/28/2025,CUST012,Delhi,Delhi,Physical,Clothing,Tops,Cotton Top,4,799,3196,1800,1396,Store Pickup,0,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB173,ORD173,5/6/2025,CUST028,Karnataka,Mysore,Online,Beauty,Makeup,Matte Lipstick,2,699,1398,800,598,Express,1,5,I absolutely love this product.,Positive,Product Experience
+FB174,ORD174,3/10/2025,CUST088,Telangana,Hyderabad,Online,Home,Decor,Wall Art,1,1499,1499,900,599,Standard,3,3,An average experience overall.,Neutral,Product Experience
+FB175,ORD175,6/13/2025,CUST097,Telangana,Hyderabad,Online,Accessories,Sunglasses,Aviator Sunglasses,2,1499,2998,1800,1198,Standard,5,1,I received the wrong item.,Negative,Wrong Item
+FB176,ORD176,3/12/2025,CUST046,Telangana,Warangal,Physical,Home,Storage,Drawer Organizer,1,599,599,350,249,Store Pickup,0,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB177,ORD177,8/21/2025,CUST078,Maharashtra,Nagpur,Online,Accessories,Watches,Digital Watch,1,3499,3499,2400,1099,Express,1,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB178,ORD178,3/19/2025,CUST111,Andhra Pradesh,Vishakapatnam,Online,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Standard,6,1,I would not recommend this product.,Negative,Product Experience
+FB179,ORD179,6/7/2025,CUST125,Maharashtra,Pune,Online,Footwear,Slippers,Flip Flops,1,499,499,280,219,Standard,4,1,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB180,ORD180,11/30/2025,CUST094,Uttar Pradesh,Noida,Online,Clothing,Shirts,Casual Shirt,1,999,999,600,399,Standard,4,5,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB181,ORD181,9/30/2025,CUST124,Madhya Pradesh,Indore,Physical,Clothing,Dresses,Maxi Dress,1,1899,1899,1200,699,Store Pickup,0,1,The quality is very poor and disappointing.,Negative,Product Quality
+FB182,ORD182,8/1/2025,CUST037,Kerala,Thiruvananthapuram,Online,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Standard,4,1,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB183,ORD183,6/6/2025,CUST127,Telangana,Hyderabad,Online,Clothing,Tops,Cotton Top,2,799,1598,900,698,Standard,6,3,The product quality is average.,Neutral,Product Quality
+FB184,ORD184,1/30/2025,CUST023,Karnataka,Bengaluru,Physical,Beauty,Makeup,Foundation,1,1199,1199,700,499,Store Pickup,0,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB185,ORD185,5/11/2025,CUST091,Madhya Pradesh,Indore,Physical,Beauty,Makeup,Foundation,2,1199,2398,1400,998,Store Pickup,0,2,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB186,ORD186,10/9/2025,CUST052,Telangana,Hyderabad,Physical,Footwear,Slippers,Flip Flops,3,499,1497,840,657,Store Pickup,0,1,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB187,ORD187,8/22/2025,CUST079,Tamil Nadu,Chennai,Online,Footwear,Formal Shoes,Loafers,3,2599,7797,5400,2397,Standard,4,4,The product arrived safely and was packaged very well.,Positive,Packaging
+FB188,ORD188,8/14/2025,CUST081,Karnataka,Bengaluru,Online,Beauty,Haircare,Hair Serum,2,899,1798,1000,798,Express,2,5,Customer service quickly replaced the incorrect item.,Positive,Wrong Item
+FB189,ORD189,9/20/2025,CUST073,Maharashtra,Mumbai,Online,Home,Kitchen,Storage Container Set,1,999,999,600,399,Standard,6,4,The product arrived safely and was packaged very well.,Positive,Packaging
+FB190,ORD190,5/18/2025,CUST081,Telangana,Hyderabad,Online,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Express,1,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB191,ORD191,2/5/2025,CUST020,Andhra Pradesh,Vishakapatnam,Online,Clothing,Trousers,Wide Leg Trousers,3,1599,4797,3000,1797,Standard,6,3,Neither cheap nor expensive for the quality.,Neutral,Price
+FB192,ORD192,11/28/2025,CUST086,Rajasthan,Jaipur,Online,Home,Bedding,Cotton Bedsheet,2,1299,2598,1800,798,Standard,6,2,I would not recommend this product.,Negative,Product Experience
+FB193,ORD193,3/16/2025,CUST144,Madhya Pradesh,Indore,Physical,Clothing,Tops,Cotton Top,1,799,799,450,349,Store Pickup,0,3,"The fit is okay, though not exactly what I expected.",Neutral,Size & Fit
+FB194,ORD194,1/24/2025,CUST071,Uttar Pradesh,Lucknow,Online,Beauty,Makeup,Matte Lipstick,2,699,1398,800,598,Express,1,3,The packaging was basic but adequate.,Neutral,Packaging
+FB195,ORD195,6/14/2025,CUST042,Telangana,Warangal,Physical,Beauty,Skincare,Face Serum,2,1299,2598,1500,1098,Store Pickup,0,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB196,ORD196,4/18/2025,CUST022,Maharashtra,Mumbai,Online,Footwear,Sandals,Flat Sandals,3,999,2997,1950,1047,Standard,4,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB197,ORD197,6/9/2025,CUST119,Madhya Pradesh,Indore,Physical,Clothing,Tops,Cotton Top,1,799,799,450,349,Store Pickup,0,1,Very disappointed with the extremely slow delivery.,Negative,Late Delivery
+FB198,ORD198,8/19/2025,CUST076,Karnataka,Bengaluru,Online,Home,Storage,Storage Basket,2,699,1398,800,598,Express,3,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB199,ORD199,4/3/2025,CUST111,Madhya Pradesh,Indore,Online,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Express,1,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB200,ORD200,11/23/2025,CUST150,Kerala,Thiruvananthapuram,Online,Home,Decor,Ceramic Vase,2,899,1798,1100,698,Express,1,3,The product quality is average.,Neutral,Product Quality
+FB201,ORD201,7/5/2025,CUST060,Andhra Pradesh,Vijaywada,Online,Accessories,Watches,Digital Watch,2,3499,6998,4800,2198,Express,2,3,"The order was a little late, but overall it was okay.",Neutral,Late Delivery
+FB202,ORD202,9/29/2025,CUST084,Maharashtra,Nagpur,Online,Beauty,Fragrance,Body Mist,1,899,899,500,399,Express,1,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB203,ORD203,1/16/2025,CUST114,Maharashtra,Nagpur,Online,Home,Decor,Ceramic Vase,2,899,1798,1100,698,Express,1,3,"The order was a little late, but overall it was okay.",Neutral,Late Delivery
+FB204,ORD204,1/8/2025,CUST010,Tamil Nadu,Chennai,Online,Home,Storage,Drawer Organizer,1,599,599,350,249,Express,3,1,The order arrived much later than expected.,Negative,Late Delivery
+FB205,ORD205,5/29/2025,CUST057,Haryana,Gurugram,Online,Beauty,Skincare,Face Moisturizer,2,799,1598,1000,598,Standard,3,4,Very happy with my overall experience.,Positive,Product Experience
+FB206,ORD206,1/5/2025,CUST056,Maharashtra,Mumbai,Online,Home,Bedding,Cotton Bedsheet,1,1299,1299,900,399,Standard,5,3,"There was a minor issue with the order, but it was eventually resolved.",Neutral,Wrong Item
+FB207,ORD207,3/22/2025,CUST047,Punjab,Amritsar,Online,Accessories,Sunglasses,Aviator Sunglasses,1,1499,1499,900,599,Express,1,4,Very happy with my overall experience.,Positive,Product Experience
+FB208,ORD208,7/14/2025,CUST133,Telangana,Hyderabad,Physical,Home,Storage,Storage Basket,2,699,1398,800,598,Store Pickup,0,4,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB209,ORD209,6/25/2025,CUST138,Karnataka,Bengaluru,Physical,Beauty,Fragrance,Floral Perfume,2,1999,3998,2400,1598,Store Pickup,0,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB210,ORD210,3/23/2025,CUST028,Punjab,Amritsar,Online,Clothing,Dresses,Floral Midi Dress,1,1499,1499,950,549,Standard,5,5,I absolutely love this product.,Positive,Product Experience
+FB211,ORD211,5/31/2025,CUST134,Karnataka,Mysore,Physical,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Store Pickup,0,5,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB212,ORD212,12/2/2025,CUST135,Maharashtra,Pune,Physical,Beauty,Haircare,Shampoo,1,599,599,350,249,Store Pickup,0,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB213,ORD213,9/24/2025,CUST048,Tamil Nadu,Coimbatore,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Standard,7,5,"There was a small mix-up initially, but it was resolved quickly.",Positive,Wrong Item
+FB214,ORD214,2/6/2025,CUST012,Telangana,Hyderabad,Online,Clothing,Jeans,Straight Fit Jeans,3,1899,5697,3750,1947,Express,2,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB215,ORD215,7/2/2025,CUST073,Punjab,Ludhiana,Physical,Clothing,Shirts,Formal Shirt,1,1499,1499,950,549,Store Pickup,0,4,Customer service was very helpful and responsive.,Positive,Customer Service
+FB216,ORD216,11/11/2025,CUST100,Andhra Pradesh,Vishakapatnam,Physical,Home,Decor,Wall Art,1,1499,1499,900,599,Store Pickup,0,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB217,ORD217,10/29/2025,CUST056,Andhra Pradesh,Vishakapatnam,Online,Beauty,Haircare,Shampoo,1,599,599,350,249,Express,2,5,Excellent value for money.,Positive,Price
+FB218,ORD218,9/22/2025,CUST022,Madhya Pradesh,Bhopal,Physical,Footwear,Slippers,House Slippers,1,699,699,400,299,Store Pickup,0,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB219,ORD219,7/11/2025,CUST012,Telangana,Warangal,Online,Footwear,Sandals,Casual Sandals,1,1199,1199,850,349,Standard,5,2,I would not recommend this product.,Negative,Product Experience
+FB220,ORD220,6/9/2025,CUST003,Telangana,Hyderabad,Online,Beauty,Fragrance,Body Mist,1,899,899,500,399,Express,3,1,The package arrived damaged.,Negative,Packaging
+FB221,ORD221,3/30/2025,CUST051,Tamil Nadu,Chennai,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Standard,6,2,The package arrived damaged.,Negative,Packaging
+FB222,ORD222,5/9/2025,CUST134,Gujarat,Ahmedabad,Physical,Beauty,Makeup,Matte Lipstick,2,699,1398,800,598,Store Pickup,0,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB223,ORD223,3/17/2025,CUST047,Uttar Pradesh,Lucknow,Online,Home,Kitchen,Storage Container Set,1,999,999,600,399,Express,3,1,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB224,ORD224,6/12/2025,CUST012,Tamil Nadu,Coimbatore,Online,Beauty,Haircare,Shampoo,1,599,599,350,249,Express,1,3,The quality is acceptable but nothing exceptional.,Neutral,Product Quality
+FB225,ORD225,9/21/2025,CUST006,Tamil Nadu,Coimbatore,Online,Home,Decor,Ceramic Vase,2,899,1798,1100,698,Express,3,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB226,ORD226,1/7/2025,CUST081,Kerala,Thiruvananthapuram,Online,Footwear,Slippers,House Slippers,1,699,699,400,299,Express,2,4,Very happy with my overall experience.,Positive,Product Experience
+FB227,ORD227,1/9/2025,CUST098,Delhi,Delhi,Online,Clothing,Jeans,Wide Leg Jeans,1,2099,2099,1400,699,Standard,7,2,Very uncomfortable and poorly fitted.,Negative,Size & Fit
+FB228,ORD228,1/22/2025,CUST073,Andhra Pradesh,Vijaywada,Online,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Express,2,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB229,ORD229,3/11/2025,CUST019,Maharashtra,Pune,Physical,Clothing,Jeans,Wide Leg Jeans,1,2099,2099,1400,699,Store Pickup,0,1,Very uncomfortable and poorly fitted.,Negative,Size & Fit
+FB230,ORD230,4/11/2025,CUST059,Uttar Pradesh,Noida,Online,Clothing,Trousers,Wide Leg Trousers,1,1599,1599,1000,599,Express,3,5,I absolutely love this product.,Positive,Product Experience
+FB231,ORD231,2/25/2025,CUST127,Andhra Pradesh,Vijaywada,Physical,Home,Storage,Storage Basket,2,699,1398,800,598,Store Pickup,0,2,Far too expensive for the quality.,Negative,Price
+FB232,ORD232,3/2/2025,CUST138,Kerala,Thiruvananthapuram,Online,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Express,1,2,Far too expensive for the quality.,Negative,Price
+FB233,ORD233,4/24/2025,CUST106,West Bengal,Kolkata,Online,Home,Storage,Drawer Organizer,1,599,599,350,249,Express,3,3,The product quality is average.,Neutral,Product Quality
+FB234,ORD234,2/7/2025,CUST118,Maharashtra,Pune,Online,Footwear,Formal Shoes,Oxford Shoes,2,2999,5998,4200,1798,Standard,3,2,The product is not worth the price.,Negative,Price
+FB235,ORD235,4/27/2025,CUST037,Madhya Pradesh,Bhopal,Online,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Express,2,3,An average experience overall.,Neutral,Product Experience
+FB236,ORD236,9/2/2025,CUST126,Telangana,Hyderabad,Online,Home,Bedding,Comforter,2,2499,4998,3400,1598,Standard,7,4,The support team resolved my issue quickly.,Positive,Customer Service
+FB237,ORD237,7/10/2025,CUST115,Maharashtra,Nagpur,Online,Beauty,Makeup,Foundation,1,1199,1199,700,499,Express,2,3,Neither cheap nor expensive for the quality.,Neutral,Price
+FB238,ORD238,7/8/2025,CUST140,Tamil Nadu,Chennai,Online,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Standard,4,1,The package arrived damaged.,Negative,Packaging
+FB239,ORD239,6/27/2025,CUST057,Karnataka,Bengaluru,Physical,Clothing,Dresses,Floral Midi Dress,1,1499,1499,950,549,Store Pickup,0,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB240,ORD240,12/10/2025,CUST046,Rajasthan,Jaipur,Online,Beauty,Fragrance,Body Mist,1,899,899,500,399,Standard,3,1,I would not recommend this product.,Negative,Product Experience
+FB241,ORD241,5/19/2025,CUST087,Telangana,Warangal,Online,Clothing,Jeans,Straight Fit Jeans,2,1899,3798,2500,1298,Standard,5,1,Very unhappy with the overall quality.,Negative,Product Quality
+FB242,ORD242,7/29/2025,CUST053,Gujarat,Ahmedabad,Online,Beauty,Haircare,Shampoo,1,599,599,350,249,Standard,5,2,The package arrived damaged.,Negative,Packaging
+FB243,ORD243,4/30/2025,CUST078,Telangana,Warangal,Online,Home,Storage,Drawer Organizer,2,599,1198,700,498,Express,1,1,The package arrived damaged.,Negative,Packaging
+FB244,ORD244,5/9/2025,CUST144,Andhra Pradesh,Vijaywada,Online,Beauty,Skincare,Face Moisturizer,3,799,2397,1500,897,Standard,5,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB245,ORD245,5/20/2025,CUST058,Tamil Nadu,Coimbatore,Physical,Beauty,Makeup,Matte Lipstick,1,699,699,400,299,Store Pickup,0,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB246,ORD246,8/20/2025,CUST096,Odisha,Cuttack,Online,Clothing,Tops,Crop Top,1,699,699,400,299,Standard,5,3,The quality is acceptable but nothing exceptional.,Neutral,Product Quality
+FB247,ORD247,7/15/2025,CUST107,Haryana,Faridabad,Online,Footwear,Sneakers,Everyday Sneakers,2,2499,4998,3600,1398,Express,2,3,The packaging was basic but adequate.,Neutral,Packaging
+FB248,ORD248,4/18/2025,CUST085,Karnataka,Mysore,Online,Home,Decor,Ceramic Vase,1,899,899,550,349,Standard,6,1,Very disappointed with this product.,Negative,Product Experience
+FB249,ORD249,10/11/2025,CUST113,Karnataka,Mysore,Online,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Express,1,3,The product quality is average.,Neutral,Product Quality
+FB250,ORD250,12/9/2025,CUST097,Karnataka,Bengaluru,Online,Footwear,Slippers,Flip Flops,1,499,499,280,219,Express,2,4,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB251,ORD251,1/15/2025,CUST086,Madhya Pradesh,Indore,Online,Beauty,Fragrance,Floral Perfume,3,1999,5997,3600,2397,Express,1,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB252,ORD252,12/24/2025,CUST124,Telangana,Warangal,Physical,Accessories,Handbags,Shoulder Bag,1,2499,2499,1650,849,Store Pickup,0,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB253,ORD253,8/22/2025,CUST081,Odisha,Bhubaneswar,Physical,Clothing,Jeans,Straight Fit Jeans,1,1899,1899,1250,649,Store Pickup,0,4,The size is perfect and fits really well.,Positive,Size & Fit
+FB254,ORD254,7/7/2025,CUST120,Punjab,Ludhiana,Online,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Express,2,5,Very happy with my overall experience.,Positive,Product Experience
+FB255,ORD255,4/2/2025,CUST063,Haryana,Faridabad,Online,Footwear,Slippers,Flip Flops,1,499,499,280,219,Express,1,2,The package arrived damaged.,Negative,Packaging
+FB256,ORD256,4/3/2025,CUST021,Tamil Nadu,Coimbatore,Online,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Standard,7,5,Very happy with my overall experience.,Positive,Product Experience
+FB257,ORD257,10/3/2025,CUST098,Andhra Pradesh,Vijaywada,Online,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Standard,6,2,Far too expensive for the quality.,Negative,Price
+FB258,ORD258,12/25/2025,CUST098,Haryana,Gurugram,Online,Beauty,Skincare,Face Moisturizer,3,799,2397,1500,897,Standard,7,3,"The product is okay, nothing special.",Neutral,Product Experience
+FB259,ORD259,11/23/2025,CUST127,Tamil Nadu,Chennai,Physical,Home,Storage,Drawer Organizer,1,599,599,350,249,Store Pickup,0,2,Far too expensive for the quality.,Negative,Price
+FB260,ORD260,9/30/2025,CUST029,Karnataka,Mysore,Online,Footwear,Formal Shoes,Oxford Shoes,1,2999,2999,2100,899,Express,3,2,Very uncomfortable and poorly fitted.,Negative,Size & Fit
+FB261,ORD261,4/19/2025,CUST084,Telangana,Warangal,Online,Home,Bedding,Cotton Bedsheet,2,1299,2598,1800,798,Standard,6,5,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB262,ORD262,4/15/2025,CUST079,Maharashtra,Nagpur,Online,Beauty,Makeup,Foundation,2,1199,2398,1400,998,Express,2,5,The product was great despite taking a little longer to arrive.,Positive,Late Delivery
+FB263,ORD263,6/28/2025,CUST007,Karnataka,Bengaluru,Physical,Clothing,Tops,Cotton Top,1,799,799,450,349,Store Pickup,0,1,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB264,ORD264,3/11/2025,CUST076,Telangana,Warangal,Online,Accessories,Sunglasses,Round Sunglasses,4,1299,5196,3000,2196,Express,3,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB265,ORD265,12/3/2025,CUST124,West Bengal,Siliguri,Online,Home,Decor,Wall Art,1,1499,1499,900,599,Standard,6,5,I absolutely love this product.,Positive,Product Experience
+FB266,ORD266,6/3/2025,CUST046,Telangana,Warangal,Physical,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Store Pickup,0,4,I absolutely love this product.,Positive,Product Experience
+FB267,ORD267,12/4/2025,CUST006,Delhi,Delhi,Online,Footwear,Formal Shoes,Loafers,2,2599,5198,3600,1598,Standard,6,2,Very uncomfortable and poorly fitted.,Negative,Size & Fit
+FB268,ORD268,7/28/2025,CUST086,Telangana,Warangal,Physical,Home,Kitchen,Coffee Mug Set,3,799,2397,1350,1047,Store Pickup,0,2,I would not recommend this product.,Negative,Product Experience
+FB269,ORD269,6/8/2025,CUST034,Telangana,Warangal,Online,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Standard,4,5,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB270,ORD270,4/3/2025,CUST052,Madhya Pradesh,Indore,Online,Accessories,Jewellery,Gold-Plated Necklace,3,1599,4797,2850,1947,Standard,3,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB271,ORD271,8/1/2025,CUST111,Odisha,Bhubaneswar,Physical,Accessories,Jewellery,Gold-Plated Necklace,4,1599,6396,3800,2596,Store Pickup,0,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB272,ORD272,3/12/2025,CUST048,Maharashtra,Nagpur,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Express,1,2,I received the wrong item.,Negative,Wrong Item
+FB273,ORD273,1/11/2025,CUST077,Maharashtra,Pune,Physical,Beauty,Fragrance,Body Mist,2,899,1798,1000,798,Store Pickup,0,5,The product was great despite taking a little longer to arrive.,Positive,Late Delivery
+FB274,ORD274,7/23/2025,CUST098,Odisha,Cuttack,Online,Accessories,Watches,Digital Watch,1,3499,3499,2400,1099,Standard,4,2,The delivery was seriously delayed.,Negative,Late Delivery
+FB275,ORD275,10/15/2025,CUST121,Maharashtra,Pune,Online,Footwear,Slippers,Flip Flops,2,499,998,560,438,Express,1,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB276,ORD276,8/28/2025,CUST018,Tamil Nadu,Chennai,Online,Beauty,Fragrance,Body Mist,4,899,3596,2000,1596,Express,3,5,"There was a small mix-up initially, but it was resolved quickly.",Positive,Wrong Item
+FB277,ORD277,10/31/2025,CUST045,Telangana,Hyderabad,Online,Footwear,Sneakers,Running Sneakers,2,3499,6998,5000,1998,Express,2,3,"The package was okay, nothing particularly impressive.",Neutral,Packaging
+FB278,ORD278,7/7/2025,CUST020,Karnataka,Mysore,Online,Home,Kitchen,Storage Container Set,2,999,1998,1200,798,Express,1,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB279,ORD279,2/5/2025,CUST086,Karnataka,Mysore,Physical,Footwear,Formal Shoes,Loafers,2,2599,5198,3600,1598,Store Pickup,0,2,I received the wrong item.,Negative,Wrong Item
+FB280,ORD280,4/23/2025,CUST025,Andhra Pradesh,Vijaywada,Online,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Standard,6,1,The delivery was seriously delayed.,Negative,Late Delivery
+FB281,ORD281,7/20/2025,CUST120,Karnataka,Bengaluru,Online,Clothing,Jeans,Straight Fit Jeans,1,1899,1899,1250,649,Standard,7,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB282,ORD282,8/4/2025,CUST145,Maharashtra,Pune,Online,Clothing,Tops,Crop Top,1,699,699,400,299,Express,3,1,Very unhappy with the overall quality.,Negative,Product Quality
+FB283,ORD283,6/7/2025,CUST139,Andhra Pradesh,Vishakapatnam,Online,Footwear,Formal Shoes,Loafers,3,2599,7797,5400,2397,Standard,3,1,Very uncomfortable and poorly fitted.,Negative,Size & Fit
+FB284,ORD284,8/6/2025,CUST010,Tamil Nadu,Coimbatore,Online,Home,Kitchen,Coffee Mug Set,1,799,799,450,349,Standard,6,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB285,ORD285,5/9/2025,CUST030,Karnataka,Bengaluru,Physical,Accessories,Handbags,Shoulder Bag,2,2499,4998,3300,1698,Store Pickup,0,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB286,ORD286,9/6/2025,CUST065,Telangana,Warangal,Online,Accessories,Jewellery,Gold-Plated Necklace,2,1599,3198,1900,1298,Express,2,2,The product delivered was not what I ordered.,Negative,Wrong Item
+FB287,ORD287,7/14/2025,CUST117,Madhya Pradesh,Bhopal,Online,Footwear,Sandals,Casual Sandals,1,1199,1199,850,349,Express,2,3,"The fit is okay, though not exactly what I expected.",Neutral,Size & Fit
+FB288,ORD288,7/29/2025,CUST012,Tamil Nadu,Coimbatore,Online,Home,Storage,Storage Basket,1,699,699,400,299,Standard,7,4,The support team resolved my issue quickly.,Positive,Customer Service
+FB289,ORD289,3/28/2025,CUST076,Telangana,Warangal,Online,Home,Kitchen,Coffee Mug Set,3,799,2397,1350,1047,Express,2,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB290,ORD290,4/20/2025,CUST003,Andhra Pradesh,Vishakapatnam,Physical,Accessories,Handbags,Mini Tote Bag,2,1999,3998,2700,1298,Store Pickup,0,5,Very happy with my overall experience.,Positive,Product Experience
+FB291,ORD291,5/10/2025,CUST082,Tamil Nadu,Chennai,Online,Beauty,Fragrance,Body Mist,2,899,1798,1000,798,Standard,4,4,I absolutely love this product.,Positive,Product Experience
+FB292,ORD292,7/16/2025,CUST072,Madhya Pradesh,Bhopal,Physical,Clothing,Trousers,Wide Leg Trousers,3,1599,4797,3000,1797,Store Pickup,0,5,Customer service quickly replaced the incorrect item.,Positive,Wrong Item
+FB293,ORD293,5/26/2025,CUST100,Maharashtra,Pune,Physical,Footwear,Slippers,Flip Flops,2,499,998,560,438,Store Pickup,0,4,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB294,ORD294,11/12/2025,CUST087,Punjab,Ludhiana,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Express,3,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB295,ORD295,1/6/2025,CUST149,Andhra Pradesh,Vijaywada,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Standard,7,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB296,ORD296,10/29/2025,CUST118,Telangana,Hyderabad,Online,Beauty,Makeup,Foundation,1,1199,1199,700,499,Standard,4,2,Very disappointed with the lack of support.,Negative,Customer Service
+FB297,ORD297,5/12/2025,CUST017,Karnataka,Bengaluru,Physical,Clothing,Jeans,Straight Fit Jeans,2,1899,3798,2500,1298,Store Pickup,0,2,I would not recommend this product.,Negative,Product Experience
+FB298,ORD298,1/14/2025,CUST004,Maharashtra,Mumbai,Physical,Beauty,Skincare,Face Moisturizer,2,799,1598,1000,598,Store Pickup,0,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB299,ORD299,8/30/2025,CUST102,Telangana,Hyderabad,Online,Footwear,Slippers,Flip Flops,1,499,499,280,219,Express,3,4,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB300,ORD300,3/15/2025,CUST054,Telangana,Warangal,Physical,Footwear,Formal Shoes,Loafers,1,2599,2599,1800,799,Store Pickup,0,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB301,ORD301,10/3/2025,CUST150,Maharashtra,Nagpur,Online,Home,Decor,Ceramic Vase,1,899,899,550,349,Standard,6,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB302,ORD302,8/12/2025,CUST015,Andhra Pradesh,Vijaywada,Physical,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Store Pickup,0,5,Customer service quickly replaced the incorrect item.,Positive,Wrong Item
+FB303,ORD303,2/1/2025,CUST047,Madhya Pradesh,Bhopal,Online,Footwear,Slippers,House Slippers,2,699,1398,800,598,Standard,5,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB304,ORD304,9/7/2025,CUST031,Tamil Nadu,Chennai,Online,Clothing,Tops,Crop Top,2,699,1398,800,598,Express,3,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB305,ORD305,1/11/2025,CUST146,Madhya Pradesh,Bhopal,Online,Footwear,Slippers,House Slippers,1,699,699,400,299,Standard,4,5,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB306,ORD306,11/9/2025,CUST150,Telangana,Warangal,Online,Accessories,Handbags,Mini Tote Bag,2,1999,3998,2700,1298,Express,2,2,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB307,ORD307,8/9/2025,CUST020,Maharashtra,Nagpur,Physical,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Store Pickup,0,2,Far too expensive for the quality.,Negative,Price
+FB308,ORD308,11/16/2025,CUST127,Karnataka,Bengaluru,Online,Beauty,Fragrance,Body Mist,4,899,3596,2000,1596,Express,3,3,"The product is okay, nothing special.",Neutral,Product Experience
+FB309,ORD309,2/22/2025,CUST007,Madhya Pradesh,Indore,Online,Clothing,Jeans,Straight Fit Jeans,1,1899,1899,1250,649,Express,3,5,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB310,ORD310,6/27/2025,CUST060,Tamil Nadu,Coimbatore,Online,Clothing,Tops,Crop Top,2,699,1398,800,598,Express,2,3,The product quality is average.,Neutral,Product Quality
+FB311,ORD311,6/15/2025,CUST077,Karnataka,Mysore,Online,Beauty,Makeup,Foundation,1,1199,1199,700,499,Express,3,4,The product arrived safely and was packaged very well.,Positive,Packaging
+FB312,ORD312,12/7/2025,CUST026,Andhra Pradesh,Vishakapatnam,Online,Clothing,Tops,Cotton Top,2,799,1598,900,698,Standard,4,4,"Happy with the product, though delivery could have been faster.",Positive,Late Delivery
+FB313,ORD313,11/8/2025,CUST053,Tamil Nadu,Chennai,Online,Home,Decor,Ceramic Vase,1,899,899,550,349,Express,3,5,The product was great despite taking a little longer to arrive.,Positive,Late Delivery
+FB314,ORD314,12/23/2025,CUST103,Andhra Pradesh,Vijaywada,Online,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Express,1,2,Very disappointed with this product.,Negative,Product Experience
+FB315,ORD315,9/2/2025,CUST100,Odisha,Cuttack,Online,Clothing,Trousers,Formal Trousers,2,1799,3598,2300,1298,Standard,7,1,Very disappointed with this product.,Negative,Product Experience
+FB316,ORD316,9/12/2025,CUST043,Gujarat,Surat,Physical,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Store Pickup,0,1,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB317,ORD317,5/13/2025,CUST083,Telangana,Hyderabad,Online,Accessories,Jewellery,Silver Earrings,2,999,1998,1100,898,Express,1,1,The package arrived damaged.,Negative,Packaging
+FB318,ORD318,7/9/2025,CUST137,Tamil Nadu,Chennai,Online,Accessories,Sunglasses,Aviator Sunglasses,1,1499,1499,900,599,Standard,4,2,Very disappointed with the lack of support.,Negative,Customer Service
+FB319,ORD319,2/5/2025,CUST096,Maharashtra,Pune,Online,Accessories,Sunglasses,Aviator Sunglasses,1,1499,1499,900,599,Standard,3,5,"Happy with the product, though delivery could have been faster.",Positive,Late Delivery
+FB320,ORD320,8/10/2025,CUST026,Maharashtra,Pune,Physical,Beauty,Haircare,Hair Serum,2,899,1798,1000,798,Store Pickup,0,4,The product was great despite taking a little longer to arrive.,Positive,Late Delivery
+FB321,ORD321,8/28/2025,CUST047,Tamil Nadu,Chennai,Online,Accessories,Jewellery,Gold-Plated Necklace,2,1599,3198,1900,1298,Express,3,4,Very happy with my overall experience.,Positive,Product Experience
+FB322,ORD322,10/11/2025,CUST061,Rajasthan,Udaipur,Online,Clothing,Jeans,Straight Fit Jeans,1,1899,1899,1250,649,Standard,6,3,The size is acceptable but could be better.,Neutral,Size & Fit
+FB323,ORD323,8/21/2025,CUST058,West Bengal,Siliguri,Online,Footwear,Formal Shoes,Loafers,3,2599,7797,5400,2397,Express,3,2,Very uncomfortable and poorly fitted.,Negative,Size & Fit
+FB324,ORD324,1/4/2025,CUST110,West Bengal,Siliguri,Physical,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Store Pickup,0,4,Excellent value for money.,Positive,Price
+FB325,ORD325,11/18/2025,CUST100,Maharashtra,Nagpur,Online,Home,Bedding,Comforter,1,2499,2499,1700,799,Standard,4,1,The quality is very poor and disappointing.,Negative,Product Quality
+FB326,ORD326,2/5/2025,CUST114,Haryana,Faridabad,Physical,Accessories,Sunglasses,Round Sunglasses,2,1299,2598,1500,1098,Store Pickup,0,3,"The order was a little late, but overall it was okay.",Neutral,Late Delivery
+FB327,ORD327,9/2/2025,CUST035,Rajasthan,Jaipur,Online,Home,Kitchen,Storage Container Set,1,999,999,600,399,Express,2,5,Very happy with my overall experience.,Positive,Product Experience
+FB328,ORD328,2/18/2025,CUST064,Delhi,Delhi,Online,Accessories,Sunglasses,Aviator Sunglasses,1,1499,1499,900,599,Standard,4,4,Really impressed with the quality of this product.,Positive,Product Quality
+FB329,ORD329,8/9/2025,CUST060,West Bengal,Siliguri,Online,Clothing,Jeans,Straight Fit Jeans,2,1899,3798,2500,1298,Standard,7,2,I received the wrong item.,Negative,Wrong Item
+FB330,ORD330,10/23/2025,CUST024,Karnataka,Mysore,Online,Clothing,Tops,Cotton Top,2,799,1598,900,698,Standard,5,3,The product quality is average.,Neutral,Product Quality
+FB331,ORD331,9/12/2025,CUST119,West Bengal,Kolkata,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Express,1,5,Very happy with my overall experience.,Positive,Product Experience
+FB332,ORD332,4/9/2025,CUST020,Tamil Nadu,Chennai,Online,Footwear,Formal Shoes,Oxford Shoes,2,2999,5998,4200,1798,Express,2,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB333,ORD333,8/13/2025,CUST138,Telangana,Warangal,Physical,Footwear,Slippers,House Slippers,1,699,699,400,299,Store Pickup,0,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB334,ORD334,12/10/2025,CUST108,Telangana,Warangal,Online,Accessories,Sunglasses,Aviator Sunglasses,1,1499,1499,900,599,Standard,4,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB335,ORD335,6/15/2025,CUST023,Karnataka,Bengaluru,Physical,Accessories,Jewellery,Gold-Plated Necklace,2,1599,3198,1900,1298,Store Pickup,0,1,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB336,ORD336,5/19/2025,CUST094,Telangana,Warangal,Physical,Home,Storage,Drawer Organizer,4,599,2396,1400,996,Store Pickup,0,3,The product quality is average.,Neutral,Product Quality
+FB337,ORD337,8/25/2025,CUST061,Punjab,Amritsar,Physical,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Store Pickup,0,5,Customer service was very helpful and responsive.,Positive,Customer Service
+FB338,ORD338,4/4/2025,CUST077,Punjab,Ludhiana,Online,Clothing,Tops,Crop Top,1,699,699,400,299,Express,1,4,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB339,ORD339,9/2/2025,CUST021,Maharashtra,Mumbai,Physical,Accessories,Watches,Digital Watch,4,3499,13996,9600,4396,Store Pickup,0,5,Customer service was very helpful and responsive.,Positive,Customer Service
+FB340,ORD340,8/9/2025,CUST061,Maharashtra,Pune,Online,Home,Bedding,Cotton Bedsheet,4,1299,5196,3600,1596,Express,3,2,The product delivered was not what I ordered.,Negative,Wrong Item
+FB341,ORD341,5/13/2025,CUST115,Karnataka,Mysore,Online,Accessories,Jewellery,Silver Earrings,2,999,1998,1100,898,Standard,4,2,The package arrived damaged.,Negative,Packaging
+FB342,ORD342,11/17/2025,CUST028,Maharashtra,Mumbai,Online,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Standard,4,4,Excellent value for money.,Positive,Price
+FB343,ORD343,8/25/2025,CUST117,Tamil Nadu,Coimbatore,Online,Home,Kitchen,Storage Container Set,1,999,999,600,399,Express,2,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB344,ORD344,8/14/2025,CUST054,Odisha,Cuttack,Online,Beauty,Makeup,Matte Lipstick,4,699,2796,1600,1196,Express,3,5,Excellent value for money.,Positive,Price
+FB345,ORD345,1/10/2025,CUST054,Gujarat,Surat,Online,Clothing,Tops,Cotton Top,2,799,1598,900,698,Standard,3,2,Very uncomfortable and poorly fitted.,Negative,Size & Fit
+FB346,ORD346,7/30/2025,CUST032,Maharashtra,Mumbai,Online,Clothing,Jeans,Straight Fit Jeans,2,1899,3798,2500,1298,Standard,7,4,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB347,ORD347,5/29/2025,CUST115,Karnataka,Bengaluru,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Express,3,4,The support team resolved my issue quickly.,Positive,Customer Service
+FB348,ORD348,7/23/2025,CUST087,Tamil Nadu,Chennai,Online,Clothing,Tops,Cotton Top,2,799,1598,900,698,Standard,4,5,"There was a small mix-up initially, but it was resolved quickly.",Positive,Wrong Item
+FB349,ORD349,9/12/2025,CUST138,Haryana,Gurugram,Online,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Standard,4,3,The quality is acceptable but nothing exceptional.,Neutral,Product Quality
+FB350,ORD350,1/5/2025,CUST145,West Bengal,Siliguri,Physical,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Store Pickup,0,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB351,ORD351,4/2/2025,CUST144,Maharashtra,Nagpur,Physical,Home,Kitchen,Storage Container Set,1,999,999,600,399,Store Pickup,0,5,The product is definitely worth the price.,Positive,Price
+FB352,ORD352,9/24/2025,CUST104,Karnataka,Mysore,Online,Beauty,Fragrance,Body Mist,1,899,899,500,399,Standard,6,4,The product is definitely worth the price.,Positive,Price
+FB353,ORD353,3/9/2025,CUST019,Maharashtra,Mumbai,Physical,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Store Pickup,0,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB354,ORD354,11/25/2025,CUST114,Karnataka,Bengaluru,Online,Beauty,Haircare,Shampoo,2,599,1198,700,498,Express,3,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB355,ORD355,12/20/2025,CUST060,Karnataka,Bengaluru,Online,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Express,2,1,Very disappointed with this product.,Negative,Product Experience
+FB356,ORD356,9/7/2025,CUST023,Maharashtra,Nagpur,Online,Accessories,Jewellery,Silver Earrings,4,999,3996,2200,1796,Standard,7,2,The product delivered was not what I ordered.,Negative,Wrong Item
+FB357,ORD357,12/7/2025,CUST040,West Bengal,Siliguri,Online,Beauty,Haircare,Hair Serum,1,899,899,500,399,Standard,7,3,The price is reasonable for what you get.,Neutral,Price
+FB358,ORD358,2/21/2025,CUST016,Telangana,Hyderabad,Online,Beauty,Makeup,Foundation,1,1199,1199,700,499,Standard,6,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB359,ORD359,2/22/2025,CUST119,Punjab,Ludhiana,Online,Beauty,Haircare,Shampoo,1,599,599,350,249,Standard,7,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB360,ORD360,2/22/2025,CUST087,Telangana,Hyderabad,Physical,Home,Kitchen,Coffee Mug Set,3,799,2397,1350,1047,Store Pickup,0,2,The package arrived damaged.,Negative,Packaging
+FB361,ORD361,5/7/2025,CUST027,Karnataka,Bengaluru,Online,Beauty,Fragrance,Floral Perfume,2,1999,3998,2400,1598,Standard,4,2,Very disappointed with this product.,Negative,Product Experience
+FB362,ORD362,6/11/2025,CUST055,Telangana,Warangal,Physical,Clothing,Tops,Cotton Top,1,799,799,450,349,Store Pickup,0,1,The size was completely wrong and did not fit.,Negative,Size & Fit
+FB363,ORD363,11/6/2025,CUST054,West Bengal,Kolkata,Online,Footwear,Formal Shoes,Loafers,1,2599,2599,1800,799,Express,2,4,The product was great despite taking a little longer to arrive.,Positive,Late Delivery
+FB364,ORD364,12/26/2025,CUST060,Madhya Pradesh,Bhopal,Online,Home,Storage,Storage Basket,1,699,699,400,299,Standard,3,2,Very disappointed with this product.,Negative,Product Experience
+FB365,ORD365,5/11/2025,CUST086,Telangana,Hyderabad,Online,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Express,1,1,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB366,ORD366,9/29/2025,CUST001,Tamil Nadu,Coimbatore,Online,Beauty,Skincare,Face Serum,2,1299,2598,1500,1098,Standard,5,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB367,ORD367,5/3/2025,CUST139,Karnataka,Bengaluru,Online,Beauty,Makeup,Matte Lipstick,2,699,1398,800,598,Express,2,4,The product is definitely worth the price.,Positive,Price
+FB368,ORD368,6/1/2025,CUST088,Rajasthan,Udaipur,Online,Beauty,Makeup,Foundation,1,1199,1199,700,499,Standard,4,4,"There was a small mix-up initially, but it was resolved quickly.",Positive,Wrong Item
+FB369,ORD369,11/4/2025,CUST044,Maharashtra,Pune,Online,Accessories,Sunglasses,Aviator Sunglasses,2,1499,2998,1800,1198,Standard,6,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB370,ORD370,2/14/2025,CUST026,Telangana,Warangal,Online,Accessories,Watches,Digital Watch,2,3499,6998,4800,2198,Standard,7,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB371,ORD371,2/21/2025,CUST087,Tamil Nadu,Coimbatore,Online,Accessories,Jewellery,Silver Earrings,2,999,1998,1100,898,Express,1,4,Really impressed with the quality of this product.,Positive,Product Quality
+FB372,ORD372,7/2/2025,CUST001,Maharashtra,Pune,Online,Home,Bedding,Comforter,2,2499,4998,3400,1598,Express,3,3,"The package was okay, nothing particularly impressive.",Neutral,Packaging
+FB373,ORD373,9/10/2025,CUST108,Kerala,kochi,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Standard,3,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB374,ORD374,10/14/2025,CUST048,West Bengal,Siliguri,Physical,Footwear,Slippers,House Slippers,1,699,699,400,299,Store Pickup,0,4,Really impressed with the quality of this product.,Positive,Product Quality
+FB375,ORD375,4/20/2025,CUST058,Maharashtra,Nagpur,Online,Home,Bedding,Cotton Bedsheet,1,1299,1299,900,399,Standard,5,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB376,ORD376,2/28/2025,CUST017,Telangana,Warangal,Online,Accessories,Jewellery,Silver Earrings,3,999,2997,1650,1347,Standard,7,2,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB377,ORD377,7/23/2025,CUST073,Tamil Nadu,Chennai,Physical,Footwear,Formal Shoes,Loafers,2,2599,5198,3600,1598,Store Pickup,0,2,I would not recommend this product.,Negative,Product Experience
+FB378,ORD378,12/29/2025,CUST146,Tamil Nadu,Chennai,Online,Home,Decor,Ceramic Vase,1,899,899,550,349,Standard,7,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB379,ORD379,10/14/2025,CUST027,Karnataka,Bengaluru,Online,Home,Decor,Ceramic Vase,1,899,899,550,349,Express,1,3,"The product is okay, nothing special.",Neutral,Product Experience
+FB380,ORD380,9/16/2025,CUST092,Telangana,Hyderabad,Online,Home,Decor,Ceramic Vase,1,899,899,550,349,Express,2,1,Very unhappy with the overall quality.,Negative,Product Quality
+FB381,ORD381,4/11/2025,CUST060,Kerala,Thiruvananthapuram,Online,Beauty,Haircare,Shampoo,1,599,599,350,249,Standard,7,5,The product is definitely worth the price.,Positive,Price
+FB382,ORD382,1/13/2025,CUST028,Karnataka,Mysore,Online,Footwear,Formal Shoes,Loafers,4,2599,10396,7200,3196,Standard,7,5,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB383,ORD383,9/13/2025,CUST082,Telangana,Warangal,Online,Footwear,Slippers,House Slippers,1,699,699,400,299,Express,3,2,The package arrived damaged.,Negative,Packaging
+FB384,ORD384,9/26/2025,CUST048,Rajasthan,Udaipur,Online,Home,Storage,Storage Basket,2,699,1398,800,598,Standard,3,4,I absolutely love this product.,Positive,Product Experience
+FB385,ORD385,12/29/2025,CUST077,Tamil Nadu,Chennai,Online,Footwear,Formal Shoes,Oxford Shoes,1,2999,2999,2100,899,Standard,5,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB386,ORD386,1/13/2025,CUST129,Telangana,Hyderabad,Online,Home,Bedding,Cotton Bedsheet,1,1299,1299,900,399,Standard,5,5,The product was great despite taking a little longer to arrive.,Positive,Late Delivery
+FB387,ORD387,4/12/2025,CUST041,Maharashtra,Mumbai,Physical,Footwear,Slippers,House Slippers,4,699,2796,1600,1196,Store Pickup,0,2,Very disappointed with the extremely slow delivery.,Negative,Late Delivery
+FB388,ORD388,3/31/2025,CUST005,Karnataka,Mysore,Online,Clothing,Tops,Crop Top,2,699,1398,800,598,Express,3,2,The product is not worth the price.,Negative,Price
+FB389,ORD389,6/28/2025,CUST107,West Bengal,Siliguri,Online,Home,Kitchen,Coffee Mug Set,2,799,1598,900,698,Express,2,2,Very disappointed with the lack of support.,Negative,Customer Service
+FB390,ORD390,8/6/2025,CUST098,Odisha,Cuttack,Physical,Footwear,Sandals,Casual Sandals,1,1199,1199,850,349,Store Pickup,0,1,Very disappointed with this product.,Negative,Product Experience
+FB391,ORD391,10/24/2025,CUST012,Telangana,Hyderabad,Online,Footwear,Slippers,House Slippers,1,699,699,400,299,Express,3,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB392,ORD392,5/23/2025,CUST018,Maharashtra,Nagpur,Physical,Home,Storage,Drawer Organizer,3,599,1797,1050,747,Store Pickup,0,4,The product arrived safely and was packaged very well.,Positive,Packaging
+FB393,ORD393,8/27/2025,CUST006,Telangana,Hyderabad,Online,Clothing,Dresses,Floral Midi Dress,1,1499,1499,950,549,Standard,6,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB394,ORD394,2/8/2025,CUST086,Odisha,Cuttack,Physical,Home,Bedding,Comforter,1,2499,2499,1700,799,Store Pickup,0,3,"The package was okay, nothing particularly impressive.",Neutral,Packaging
+FB395,ORD395,7/6/2025,CUST146,Telangana,Warangal,Physical,Clothing,Dresses,Floral Midi Dress,1,1499,1499,950,549,Store Pickup,0,1,The size was completely wrong and did not fit.,Negative,Size & Fit
+FB396,ORD396,11/17/2025,CUST034,Kerala,Thiruvananthapuram,Online,Footwear,Slippers,House Slippers,1,699,699,400,299,Express,3,3,An average experience overall.,Neutral,Product Experience
+FB397,ORD397,8/22/2025,CUST017,Andhra Pradesh,Vijaywada,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Standard,7,3,The price is reasonable for what you get.,Neutral,Price
+FB398,ORD398,12/23/2025,CUST002,Tamil Nadu,Coimbatore,Online,Accessories,Jewellery,Silver Earrings,1,999,999,550,449,Standard,6,1,Very unhappy with the overall quality.,Negative,Product Quality
+FB399,ORD399,9/27/2025,CUST149,Karnataka,Bengaluru,Physical,Home,Bedding,Comforter,2,2499,4998,3400,1598,Store Pickup,0,3,The quality is acceptable but nothing exceptional.,Neutral,Product Quality
+FB400,ORD400,11/23/2025,CUST046,Karnataka,Bengaluru,Online,Beauty,Skincare,Face Serum,3,1299,3897,2250,1647,Standard,7,3,"The order was a little late, but overall it was okay.",Neutral,Late Delivery
+FB401,ORD401,3/19/2025,CUST015,Haryana,Gurugram,Physical,Clothing,Tops,Crop Top,1,699,699,400,299,Store Pickup,0,4,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB402,ORD402,7/7/2025,CUST057,Uttar Pradesh,Noida,Online,Home,Bedding,Cotton Bedsheet,2,1299,2598,1800,798,Express,1,4,I absolutely love this product.,Positive,Product Experience
+FB403,ORD403,5/23/2025,CUST126,Telangana,Warangal,Online,Clothing,Tops,Cotton Top,4,799,3196,1800,1396,Standard,5,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB404,ORD404,5/26/2025,CUST035,Punjab,Ludhiana,Online,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Standard,4,5,The product was great despite taking a little longer to arrive.,Positive,Late Delivery
+FB405,ORD405,1/7/2025,CUST032,Tamil Nadu,Coimbatore,Online,Footwear,Sneakers,Everyday Sneakers,2,2499,4998,3600,1398,Standard,6,4,I absolutely love this product.,Positive,Product Experience
+FB406,ORD406,12/27/2025,CUST143,Haryana,Gurugram,Physical,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Store Pickup,0,3,"There was a minor issue with the order, but it was eventually resolved.",Neutral,Wrong Item
+FB407,ORD407,3/11/2025,CUST091,Telangana,Warangal,Physical,Beauty,Haircare,Shampoo,1,599,599,350,249,Store Pickup,0,2,Very disappointed with the extremely slow delivery.,Negative,Late Delivery
+FB408,ORD408,12/3/2025,CUST133,Uttar Pradesh,Noida,Online,Beauty,Haircare,Shampoo,2,599,1198,700,498,Standard,4,2,The package arrived damaged.,Negative,Packaging
+FB409,ORD409,6/30/2025,CUST105,Telangana,Hyderabad,Online,Footwear,Formal Shoes,Oxford Shoes,3,2999,8997,6300,2697,Standard,5,4,The product arrived safely and was packaged very well.,Positive,Packaging
+FB410,ORD410,6/27/2025,CUST147,West Bengal,Siliguri,Online,Beauty,Skincare,Face Serum,1,1299,1299,750,549,Standard,4,2,The product is not worth the price.,Negative,Price
+FB411,ORD411,5/7/2025,CUST140,Haryana,Faridabad,Online,Clothing,Dresses,Floral Midi Dress,1,1499,1499,950,549,Express,1,3,Customer service was average.,Neutral,Customer Service
+FB412,ORD412,4/21/2025,CUST123,Telangana,Hyderabad,Online,Accessories,Watches,Classic Watch,2,2999,5998,4200,1798,Express,1,5,The product was great despite taking a little longer to arrive.,Positive,Late Delivery
+FB413,ORD413,9/17/2025,CUST034,Gujarat,Ahmedabad,Online,Beauty,Makeup,Matte Lipstick,1,699,699,400,299,Express,3,3,The packaging was basic but adequate.,Neutral,Packaging
+FB414,ORD414,5/11/2025,CUST075,Kerala,Thiruvananthapuram,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Express,2,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB415,ORD415,11/30/2025,CUST012,Maharashtra,Pune,Online,Beauty,Makeup,Matte Lipstick,3,699,2097,1200,897,Express,1,3,The price is reasonable for what you get.,Neutral,Price
+FB416,ORD416,11/4/2025,CUST079,Maharashtra,Mumbai,Physical,Footwear,Sandals,Casual Sandals,1,1199,1199,850,349,Store Pickup,0,3,The quality is acceptable but nothing exceptional.,Neutral,Product Quality
+FB417,ORD417,8/4/2025,CUST006,Madhya Pradesh,Bhopal,Online,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Express,1,1,Very unhappy with the overall quality.,Negative,Product Quality
+FB418,ORD418,4/17/2025,CUST016,Andhra Pradesh,Vishakapatnam,Physical,Footwear,Sandals,Flat Sandals,2,999,1998,1300,698,Store Pickup,0,5,Very comfortable and the fit is exactly right.,Positive,Size & Fit
+FB419,ORD419,9/5/2025,CUST119,Rajasthan,Jaipur,Physical,Home,Bedding,Cotton Bedsheet,3,1299,3897,2700,1197,Store Pickup,0,5,Excellent value for money.,Positive,Price
+FB420,ORD420,3/1/2025,CUST081,Telangana,Warangal,Online,Footwear,Slippers,Flip Flops,1,499,499,280,219,Standard,7,1,Very unhappy with the overall quality.,Negative,Product Quality
+FB421,ORD421,7/3/2025,CUST121,Telangana,Hyderabad,Physical,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Store Pickup,0,3,The support team was okay but could have responded faster.,Neutral,Customer Service
+FB422,ORD422,6/12/2025,CUST079,Karnataka,Bengaluru,Physical,Home,Kitchen,Coffee Mug Set,1,799,799,450,349,Store Pickup,0,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB423,ORD423,5/23/2025,CUST074,Rajasthan,Jaipur,Online,Home,Decor,Wall Art,1,1499,1499,900,599,Express,3,5,The product was great despite taking a little longer to arrive.,Positive,Late Delivery
+FB424,ORD424,12/26/2025,CUST142,Uttar Pradesh,Lucknow,Online,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Standard,3,2,Very unhappy with the overall quality.,Negative,Product Quality
+FB425,ORD425,3/18/2025,CUST148,Karnataka,Bengaluru,Online,Home,Bedding,Cotton Bedsheet,1,1299,1299,900,399,Standard,3,5,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB426,ORD426,1/1/2025,CUST054,Punjab,Amritsar,Physical,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Store Pickup,0,1,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB427,ORD427,9/12/2025,CUST111,Tamil Nadu,Coimbatore,Online,Accessories,Watches,Digital Watch,1,3499,3499,2400,1099,Standard,3,4,Customer service was very helpful and responsive.,Positive,Customer Service
+FB428,ORD428,5/31/2025,CUST003,Andhra Pradesh,Vijaywada,Online,Beauty,Haircare,Shampoo,2,599,1198,700,498,Standard,4,5,I absolutely love this product.,Positive,Product Experience
+FB429,ORD429,1/27/2025,CUST088,Rajasthan,Udaipur,Online,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Standard,3,2,The product is not worth the price.,Negative,Price
+FB430,ORD430,4/13/2025,CUST034,Telangana,Warangal,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Express,1,3,"The order needed a correction, but the process was manageable.",Neutral,Wrong Item
+FB431,ORD431,5/31/2025,CUST118,Telangana,Warangal,Online,Beauty,Fragrance,Body Mist,1,899,899,500,399,Express,1,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB432,ORD432,2/5/2025,CUST007,Tamil Nadu,Chennai,Online,Footwear,Slippers,House Slippers,2,699,1398,800,598,Express,1,2,I would not recommend this product.,Negative,Product Experience
+FB433,ORD433,5/8/2025,CUST067,Uttar Pradesh,Noida,Online,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Express,2,1,The delivery was seriously delayed.,Negative,Late Delivery
+FB434,ORD434,11/25/2025,CUST005,Delhi,Delhi,Online,Clothing,Dresses,Maxi Dress,1,1899,1899,1200,699,Standard,7,4,Excellent value for money.,Positive,Price
+FB435,ORD435,11/23/2025,CUST122,Telangana,Warangal,Online,Accessories,Jewellery,Silver Earrings,1,999,999,550,449,Standard,4,4,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB436,ORD436,11/25/2025,CUST045,Uttar Pradesh,Lucknow,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Express,1,5,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB437,ORD437,8/7/2025,CUST128,Tamil Nadu,Chennai,Online,Beauty,Haircare,Hair Serum,1,899,899,500,399,Standard,4,3,The product quality is average.,Neutral,Product Quality
+FB438,ORD438,8/22/2025,CUST091,Andhra Pradesh,Vishakapatnam,Online,Accessories,Jewellery,Silver Earrings,2,999,1998,1100,898,Express,1,5,Customer service quickly replaced the incorrect item.,Positive,Wrong Item
+FB439,ORD439,10/25/2025,CUST104,Telangana,Hyderabad,Physical,Footwear,Sneakers,Everyday Sneakers,3,2499,7497,5400,2097,Store Pickup,0,2,The quality is very poor and disappointing.,Negative,Product Quality
+FB440,ORD440,9/17/2025,CUST015,Andhra Pradesh,Vijaywada,Online,Beauty,Haircare,Hair Serum,1,899,899,500,399,Standard,7,3,"The package was okay, nothing particularly impressive.",Neutral,Packaging
+FB441,ORD441,7/15/2025,CUST050,Tamil Nadu,Coimbatore,Physical,Footwear,Slippers,Flip Flops,1,499,499,280,219,Store Pickup,0,4,Really impressed with the quality of this product.,Positive,Product Quality
+FB442,ORD442,2/2/2025,CUST081,Kerala,Thiruvananthapuram,Online,Clothing,Dresses,Floral Midi Dress,2,1499,2998,1900,1098,Express,2,2,Very uncomfortable and poorly fitted.,Negative,Size & Fit
+FB443,ORD443,8/7/2025,CUST076,Karnataka,Bengaluru,Online,Home,Decor,Ceramic Vase,4,899,3596,2200,1396,Express,3,4,I absolutely love this product.,Positive,Product Experience
+FB444,ORD444,6/12/2025,CUST005,Tamil Nadu,Chennai,Online,Footwear,Sandals,Casual Sandals,1,1199,1199,850,349,Standard,7,1,The quality is very poor and disappointing.,Negative,Product Quality
+FB445,ORD445,11/20/2025,CUST001,Uttar Pradesh,Lucknow,Online,Home,Bedding,Cotton Bedsheet,1,1299,1299,900,399,Express,3,2,The package arrived damaged.,Negative,Packaging
+FB446,ORD446,2/21/2025,CUST014,Punjab,Amritsar,Online,Accessories,Watches,Digital Watch,3,3499,10497,7200,3297,Standard,3,4,"Happy with the product, though delivery could have been faster.",Positive,Late Delivery
+FB447,ORD447,3/29/2025,CUST114,Maharashtra,Nagpur,Online,Clothing,Shirts,Casual Shirt,2,999,1998,1200,798,Standard,5,5,The size is perfect and fits really well.,Positive,Size & Fit
+FB448,ORD448,11/12/2025,CUST010,Andhra Pradesh,Vishakapatnam,Physical,Accessories,Sunglasses,Round Sunglasses,2,1299,2598,1500,1098,Store Pickup,0,2,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB449,ORD449,6/28/2025,CUST015,Andhra Pradesh,Vijaywada,Online,Footwear,Slippers,Flip Flops,2,499,998,560,438,Express,2,4,Really impressed with the quality of this product.,Positive,Product Quality
+FB450,ORD450,9/24/2025,CUST042,Maharashtra,Mumbai,Online,Beauty,Skincare,Face Moisturizer,1,799,799,500,299,Express,1,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB451,ORD451,9/28/2025,CUST020,Punjab,Amritsar,Online,Home,Kitchen,Coffee Mug Set,3,799,2397,1350,1047,Express,3,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB452,ORD452,2/14/2025,CUST131,Haryana,Faridabad,Physical,Home,Bedding,Comforter,4,2499,9996,6800,3196,Store Pickup,0,5,Very happy with my overall experience.,Positive,Product Experience
+FB453,ORD453,7/4/2025,CUST125,Telangana,Hyderabad,Online,Home,Kitchen,Coffee Mug Set,1,799,799,450,349,Standard,6,3,"The product is okay, nothing special.",Neutral,Product Experience
+FB454,ORD454,8/12/2025,CUST097,Andhra Pradesh,Vijaywada,Online,Clothing,Dresses,Maxi Dress,1,1899,1899,1200,699,Express,1,5,The size is perfect and fits really well.,Positive,Size & Fit
+FB455,ORD455,9/14/2025,CUST105,Delhi,Delhi,Online,Accessories,Watches,Digital Watch,1,3499,3499,2400,1099,Express,2,2,Very poor packaging and the item was not properly protected.,Negative,Packaging
+FB456,ORD456,8/25/2025,CUST027,Maharashtra,Pune,Online,Beauty,Skincare,Face Moisturizer,2,799,1598,1000,598,Express,2,1,The delivery was seriously delayed.,Negative,Late Delivery
+FB457,ORD457,4/15/2025,CUST112,Rajasthan,Jaipur,Online,Clothing,Shirts,Casual Shirt,1,999,999,600,399,Express,1,3,The quality is acceptable but nothing exceptional.,Neutral,Product Quality
+FB458,ORD458,3/14/2025,CUST052,Telangana,Hyderabad,Physical,Home,Decor,Wall Art,3,1499,4497,2700,1797,Store Pickup,0,4,Really impressed with the quality of this product.,Positive,Product Quality
+FB459,ORD459,6/12/2025,CUST064,Telangana,Warangal,Online,Home,Storage,Storage Basket,2,699,1398,800,598,Express,3,3,"The package was okay, nothing particularly impressive.",Neutral,Packaging
+FB460,ORD460,3/5/2025,CUST150,Karnataka,Bengaluru,Physical,Footwear,Slippers,House Slippers,1,699,699,400,299,Store Pickup,0,2,The product is not worth the price.,Negative,Price
+FB461,ORD461,8/23/2025,CUST016,Karnataka,Mysore,Online,Home,Storage,Storage Basket,1,699,699,400,299,Standard,7,3,"The package was okay, nothing particularly impressive.",Neutral,Packaging
+FB462,ORD462,11/2/2025,CUST123,Uttar Pradesh,Noida,Online,Beauty,Skincare,Face Serum,1,1299,1299,750,549,Standard,4,4,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB463,ORD463,4/4/2025,CUST003,Tamil Nadu,Chennai,Physical,Clothing,Shirts,Casual Shirt,1,999,999,600,399,Store Pickup,0,2,The order arrived much later than expected.,Negative,Late Delivery
+FB464,ORD464,3/12/2025,CUST021,Odisha,Cuttack,Online,Accessories,Handbags,Mini Tote Bag,1,1999,1999,1350,649,Express,2,4,Customer service quickly replaced the incorrect item.,Positive,Wrong Item
+FB465,ORD465,10/11/2025,CUST029,Punjab,Amritsar,Online,Home,Decor,Wall Art,1,1499,1499,900,599,Standard,5,1,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB466,ORD466,9/14/2025,CUST006,Haryana,Faridabad,Online,Accessories,Watches,Classic Watch,1,2999,2999,2100,899,Standard,6,2,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB467,ORD467,3/8/2025,CUST141,Uttar Pradesh,Noida,Online,Clothing,Trousers,Wide Leg Trousers,2,1599,3198,2000,1198,Express,2,4,The product is definitely worth the price.,Positive,Price
+FB468,ORD468,1/15/2025,CUST009,Haryana,Faridabad,Online,Home,Storage,Drawer Organizer,1,599,599,350,249,Express,1,5,The product arrived safely and was packaged very well.,Positive,Packaging
+FB469,ORD469,5/26/2025,CUST052,Rajasthan,Udaipur,Online,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Standard,7,1,The package arrived damaged.,Negative,Packaging
+FB470,ORD470,4/21/2025,CUST017,Kerala,Thiruvananthapuram,Physical,Footwear,Slippers,Flip Flops,1,499,499,280,219,Store Pickup,0,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB471,ORD471,9/26/2025,CUST034,Kerala,Thiruvananthapuram,Online,Accessories,Watches,Digital Watch,1,3499,3499,2400,1099,Standard,3,3,The product quality is average.,Neutral,Product Quality
+FB472,ORD472,5/23/2025,CUST109,Telangana,Hyderabad,Physical,Accessories,Watches,Classic Watch,4,2999,11996,8400,3596,Store Pickup,0,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB473,ORD473,7/19/2025,CUST013,Karnataka,Bengaluru,Online,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Standard,3,4,Very happy with my overall experience.,Positive,Product Experience
+FB474,ORD474,6/29/2025,CUST002,Tamil Nadu,Coimbatore,Online,Footwear,Sneakers,Everyday Sneakers,1,2499,2499,1800,699,Standard,6,3,The size is acceptable but could be better.,Neutral,Size & Fit
+FB475,ORD475,12/21/2025,CUST045,Rajasthan,Jaipur,Online,Accessories,Handbags,Shoulder Bag,1,2499,2499,1650,849,Express,1,4,Customer service was very helpful and responsive.,Positive,Customer Service
+FB476,ORD476,8/2/2025,CUST081,West Bengal,Siliguri,Online,Clothing,Dresses,Maxi Dress,1,1899,1899,1200,699,Express,3,5,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB477,ORD477,5/17/2025,CUST115,Tamil Nadu,Chennai,Physical,Clothing,Trousers,Formal Trousers,1,1799,1799,1150,649,Store Pickup,0,2,I received the wrong item.,Negative,Wrong Item
+FB478,ORD478,3/15/2025,CUST138,Tamil Nadu,Chennai,Online,Beauty,Fragrance,Floral Perfume,2,1999,3998,2400,1598,Express,2,5,Really impressed with the quality of this product.,Positive,Product Quality
+FB479,ORD479,8/23/2025,CUST057,Andhra Pradesh,Vijaywada,Physical,Accessories,Sunglasses,Round Sunglasses,1,1299,1299,750,549,Store Pickup,0,5,"There was a small mix-up initially, but it was resolved quickly.",Positive,Wrong Item
+FB480,ORD480,10/20/2025,CUST087,Odisha,Bhubaneswar,Online,Accessories,Watches,Classic Watch,2,2999,5998,4200,1798,Standard,3,4,The support team resolved my issue quickly.,Positive,Customer Service
+FB481,ORD481,2/28/2025,CUST019,Maharashtra,Nagpur,Physical,Home,Storage,Storage Basket,3,699,2097,1200,897,Store Pickup,0,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB482,ORD482,7/7/2025,CUST114,Maharashtra,Nagpur,Physical,Beauty,Haircare,Shampoo,2,599,1198,700,498,Store Pickup,0,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB483,ORD483,12/8/2025,CUST059,Uttar Pradesh,Lucknow,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Standard,3,5,The quality is amazing and exceeded my expectations.,Positive,Product Quality
+FB484,ORD484,11/18/2025,CUST079,Uttar Pradesh,Noida,Online,Clothing,Tops,Crop Top,1,699,699,400,299,Standard,3,1,I would not recommend this product.,Negative,Product Experience
+FB485,ORD485,8/15/2025,CUST115,Maharashtra,Pune,Online,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Express,1,2,Customer service was unhelpful and frustrating.,Negative,Customer Service
+FB486,ORD486,12/31/2025,CUST116,Maharashtra,Nagpur,Online,Footwear,Formal Shoes,Oxford Shoes,1,2999,2999,2100,899,Standard,4,2,The size was completely wrong and did not fit.,Negative,Size & Fit
+FB487,ORD487,2/21/2025,CUST051,West Bengal,Kolkata,Online,Accessories,Sunglasses,Round Sunglasses,2,1299,2598,1500,1098,Standard,7,1,Very disappointed with the extremely slow delivery.,Negative,Late Delivery
+FB488,ORD488,8/30/2025,CUST079,Karnataka,Bengaluru,Online,Accessories,Jewellery,Gold-Plated Necklace,1,1599,1599,950,649,Standard,4,5,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB489,ORD489,2/7/2025,CUST142,Odisha,Cuttack,Physical,Beauty,Fragrance,Floral Perfume,1,1999,1999,1200,799,Store Pickup,0,1,The quality is very poor and disappointing.,Negative,Product Quality
+FB490,ORD490,9/11/2025,CUST081,Andhra Pradesh,Vijaywada,Online,Beauty,Fragrance,Body Mist,3,899,2697,1500,1197,Express,3,3,"The package was okay, nothing particularly impressive.",Neutral,Packaging
+FB491,ORD491,4/21/2025,CUST109,Andhra Pradesh,Vishakapatnam,Physical,Footwear,Formal Shoes,Oxford Shoes,1,2999,2999,2100,899,Store Pickup,0,2,The product feels cheap and did not meet my expectations.,Negative,Product Quality
+FB492,ORD492,8/30/2025,CUST089,Madhya Pradesh,Bhopal,Online,Home,Decor,Wall Art,1,1499,1499,900,599,Standard,6,5,"There was a small mix-up initially, but it was resolved quickly.",Positive,Wrong Item
+FB493,ORD493,2/4/2025,CUST121,Delhi,Delhi,Online,Home,Decor,Wall Art,3,1499,4497,2700,1797,Express,2,3,"The product is okay, nothing special.",Neutral,Product Experience
+FB494,ORD494,8/17/2025,CUST015,Telangana,Hyderabad,Online,Beauty,Skincare,Face Moisturizer,3,799,2397,1500,897,Standard,3,5,Excellent packaging and the item arrived in perfect condition.,Positive,Packaging
+FB495,ORD495,8/4/2025,CUST060,Gujarat,Ahmedabad,Online,Home,Storage,Storage Basket,4,699,2796,1600,1196,Standard,4,2,The order arrived much later than expected.,Negative,Late Delivery
+FB496,ORD496,3/6/2025,CUST063,Telangana,Hyderabad,Online,Accessories,Sunglasses,Aviator Sunglasses,1,1499,1499,900,599,Standard,7,4,"Happy with the product, though delivery could have been faster.",Positive,Late Delivery
+FB497,ORD497,3/4/2025,CUST009,Gujarat,Ahmedabad,Online,Footwear,Sneakers,Everyday Sneakers,2,2499,4998,3600,1398,Standard,5,2,The size was completely wrong and did not fit.,Negative,Size & Fit
+FB498,ORD498,11/9/2025,CUST116,Haryana,Faridabad,Physical,Beauty,Haircare,Shampoo,1,599,599,350,249,Store Pickup,0,5,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB499,ORD499,8/30/2025,CUST090,West Bengal,Kolkata,Physical,Beauty,Skincare,Face Serum,2,1299,2598,1500,1098,Store Pickup,0,4,"Excellent quality, I am very happy with the product.",Positive,Product Quality
+FB500,ORD500,12/10/2025,CUST095,Punjab,Ludhiana,Online,Clothing,Tops,Cotton Top,1,799,799,450,349,Express,2,2,The size was completely wrong and did not fit.,Negative,Size & Fit
